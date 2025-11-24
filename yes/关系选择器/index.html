@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 后代选择器 */
+        ul li{
+            color: blueviolet;
+        }
+        /* 子代元素选择器 */
+        div>a{
+            color: salmon;
+        }
+        /* 相邻兄弟选择器 */
+        h1+p{
+            color: turquoise;
+        }
+        /* 通用兄弟选择器 */
+        h3~p{
+            color: rgb(215, 21, 183);
+        }
+
+    </style>
+</head>
+
+<body>
+    <ul>
+        <li>宝马</li>
+        <li>比亚迪</li>
+        <li>奔驰</li>
+    </ul>
+    <ol>
+        <li>奥迪</li>
+        <li>特斯拉</li>
+    </ol>
+
+    <div>
+        <a href="#">子元素1</a>
+       <p>
+         <a href="#">孙子元素2</a>
+       </p>
+        <a href="#">子元素3</a>
+    </div>
+
+    <h1>我是标题1</h1>
+    <p>我是兄弟元素1</p>
+    <p>我是兄弟元素2</p>
+
+    <h3>我是标题3</h3>
+    <p>我是兄弟1</p>
+    <p>我是兄弟2</p>
+
+
+</body>
+
+</html>

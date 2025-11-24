@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="学习">
+    <style>
+        .w{
+            height: 50px;
+        }
+    </style>
+    <!-- 网页标题 -->
+    <!-- 这里也是一个注释，不会被浏览器读取-->
+    <title>我的第一个网页</title>
+</head>
+
+<body>
+    这是一个网页的主体内容。
+    <div></div>
+    <h1 align="left">这是一级标题</h1>
+    <h2 align="center">这是二级标题</h2>
+    <h3 align="right">这是三级标题</h3>
+    <h4>这是四级标题</h4>
+    <h5>这是五级标题</h5>
+    <h6>这是六级标题</h6>
+    <hr>
+    <h1></h1>
+    <h2></h2>
+    <h3></h3>
+    <h4></h4>
+    <h5></h5>
+    <h6></h6>
+    <p>这是一个段落。</p>
+    <p>这是另一个段落。</p>
+    <p>这</br>是一个</br>演示分行效果。</p>
+    </div>
+    <div>
+        <hr color="red" width="300px" size="5px" align="left">
+        <hr color="red" width="400px" size="6px" align="right">
+        <hr color="red" width="500px" size="7px" align="center">
+    </div>
+    <!--图片标签和路径-->
+    <div>
+        <img src="./imgs/Content_categories_venn.png" alt="图片" width="200px" height="200px" align="left" title="美率啊">
+        <img src="./imgs/Content_categories_venn.png" alt="图片" width="200px" height="200px" align="center" title="美率啊">
+        <img src="./imgs/Content_categories_venn.png" alt="图片" width="200px" height="200px" align="right" title="美率啊">
+        <!--绝对路径-->
+        <img src="D:\img\1.jpg" width="400px">
+        <!--相对路径:图片和当前文件夹的关系-->
+        <img src="./1.jpg" width="400px">
+        <!--相对路径：图片和网页的关系-->
+        <img src="./imgs/image-20211014152648100.png" width=400px>
+        <!--相对路径：本文件夹和另外文件夹的关系-->
+        <img src="../img/1.jpg" width=400px alt="风景">
+        <!--网络路径-->
+        <img src="https://ts4.tc.mm.bing.net/th/id/OIP-C.VB0xXeSxHnngvLhPNczzCwHaEo?rs=1&pid=ImgDetMain&o=7&rm=3">
+    </div>
+    <!--超链接-->
+    <div>
+        <a href="http:www.itbaizhan.com">百战程序员</a>
+        <a href="http:www.baidu.com">百度一下</a>
+        <a href="#hello">当前页面</a>
+        <a href="#text">当前页面</a>
+        <p id="text1" class="w">文本1</p>
+        <p class="w">文本2</p>
+        <p class="w">文本3</p>
+        <a href="#text1">跳到1</a>
+        <p id="text" class="w">文本4</p>
+        <a href="#">回到顶部</a>
+    </div>
+    <!--文本标签-->
+    <div>
+        <em>着重文字</em>
+        <b>粗体</b>
+        <i>斜体</i>
+        <strong>加重语气</strong>
+        <sub>下标</sub>
+        <sup>上标</sup>
+        <del>删除字</del>
+        <span>没有特殊意义</span>
+
+    </div>
+    <!--列表标签-->
+    <div>
+        <!--有序列表-->
+        <ol type="1">
+            <li>第一项</li>
+            <li>第二项</li>
+            <li>第三项</li>
+        </ol>
+        <ol type="A">
+            <li>第一项</li>
+            <li>第二项</li>
+            <li>第三项</li>
+        </ol>
+        <ol type="a">
+            <li>第一项</li>
+            <li>第二项</li>
+            <li>第三项</li>
+        </ol>
+        <ol>
+            <li>阿里</li>
+            <li>百战</li>
+            <li>
+                腾讯
+                <ol type="A">
+                    <li>阿里</li>
+                    <li>百度</li>
+                    <li>腾讯</li>
+                </ol>
+            </li>
+        </ol>
+        <!--无序列表-->
+        <ul type="circle">
+            <li>新闻1</li>
+            <li>新闻2</li>
+            <li>新闻3</li>
+        </ul>
+        <ul type="square">
+            <li>新闻1</li>
+            <li>新闻2</li>
+            <li>新闻3</li>
+        </ul>
+        <ul type="disc">
+            <li>新闻1</li>
+            <li>新闻2</li>
+            <li>新闻3</li>
+        </ul>
+        <ul type="none">
+            <li>新闻1</li>
+            <li>新闻2</li>
+            <li>新闻3</li>
+        </ul>
+        <ul>
+            <li>新闻1</li>
+            <li>新闻2</li>
+            <li>
+                新闻3
+                <ul type="square">
+                    <li>新闻1</li>
+                    <li>新闻2</li>
+                    <li>新闻3</li>
+                </ul>
+        </ul>
+        <ul>
+            <li><a href="#">小米手机</a></li>
+            <li>Redmin手机</li>
+            <li>电视</li>
+            <li>平板</li>
+        </ul>
+        <!--快捷键-->
+        ul>li*5
+        ul>li>a[href="#"]
+        <!--自定义列表-->
+        <dl>
+            <dt>百站程序员</dt>
+            <dd>java</dd>
+            <dd>web</dd>
+            <dt>腾讯</dt>
+            <dd>王者荣耀</dd>
+            <dd>和平精英</dd>
+            <dd>QQ飞车</dd>
+        </dl>
+    </div>
+     <!--表格标签-->
+    <div>
+       <table border="1">
+        <tr>
+            <td>单元格</td>
+            <td>单元格</td>
+            <td>单元格</td>
+        </tr>
+        <tr>
+            <td>单元格</td>
+            <td>单元格</td>
+            <td>单元格</td>
+        </tr>
+        table>tr*4>td*4[]
+       </table>
+       <!--表格其它标签-->
+       <caption></caption> //表格名字
+       <thead></thead>//表格头部
+       <th></th>//特殊单元格
+       <tbody></tbody>//表格的身体
+       <tfoot></tfoot>//表格的底部
+       <table border="1">
+        <caption>百战程序员</caption>
+        <thead>
+            <th>姓名</th>
+            <th>年龄</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>罗</td>
+                <td>18</td>
+            </tr>
+            <tr>
+                <td>李阳</td>
+                <td>20</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td>王五</td>
+                <td>40</td>
+            </tr>
+        </tfoot>
+       </table>
+    </div>
+    <!--单元格合并属性-->
+    <div>
+        <table align="center" border="1" width="500px" height="200px" cellspacing="0">
+            <tr>
+                <td colspan="3">单元格1-2-3</td>
+                <!--表格合并：行：合并命令：colspan-->
+                <td>单元格4</td>
+                <td>单元格5</td>
+            </tr>
+            <tr>
+                <td>单元格6</td>
+                <td>单元格7</td>
+                <td rowspan="3">单元格8-13-18</td>
+                <!-- //表格合并：列：合并命令：rowspan -->
+                <td colspan="2" rowspan="2">单元格9-10-14-15</td>
+            </tr>
+            <tr>
+                <td rowspan="2">单元格11-16</td>
+                <td>单元格12</td>
+            </tr>
+            <tr>
+                <td>单元格17</td>
+                <td>单元格19</td>
+                <td>单元格20</td>
+            </tr>
+        </table>
+    </div>
+    <div>
+        <!--Forrm表单-->
+        <form action="" method="get" name="myform">
+            <label for="name">用户名</label>
+            <input id="name" type="text">
+            <input type="submit" value="确定">
+        </form>
+        <!--表单元素-->
+        <form>
+            <!-- //文本域类型
+            //密码框：type="password" 单选框按钮：type="radio"
+            //复选框：type="checkbox" 文件上传：type="file"
+            //提交按钮：type="submint" 重置按钮：type="reset" -->
+            <label fo="usename">用户名</label>
+            <input id="usename" type="text" name="usename">
+            <label fro="password">密码</label>
+            <input id="password" type="password" name="password">
+            <input type="submit" value="登录">
+        </form>
+        <!--单选框-->
+        <form>
+            <input type="radio" name="user" value="nan">男
+            <input type="radio" name="user" value="nv">女
+        </form>
+        <!--复选框-->
+        <form>
+            <input type="checkbox" name="info" value="game">打游戏
+            <input type="checkbox" name="info" value="music">听音乐
+            <input type="checkbox" name="info" value="boll">打球
+        </form>
+        <!--提交按钮-->
+        <form>
+            <input type="file">
+            <input type="submit" value="确定">
+        </form>
+        <!--重置按钮-->
+        <form action="">
+            <input type="checkbox" name="info" value="game">打游戏
+            <input type="checkbox" name="info" value="music">听音乐
+            <input type="checkbox" name="info" value="boll">打球
+            <input type="file">
+            <input type="submit" value="确定"> 
+            <input type="reset"> 
+        </form>
+    </div>
+      <!--实体字符-->
+    <div>
+        <!--无论在什么语言中，关键字都是不能使用的-->
+        <p>这是一段文本&lt;</p>
+        <p>&copy; &#169</p>
+    </div>
+
+</body>
+
+</html>

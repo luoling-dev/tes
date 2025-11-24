@@ -1,0 +1,38 @@
+<!DOCTYPE html> <!-- 声明文档类型为 HTML5 -->
+<html lang="en"> <!-- 根元素，lang 指定文档语言为英文 -->
+<head> <!-- 文档头部，包含元数据和样式等 -->
+    <meta charset="UTF-8"> <!-- 设置字符编码为 UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 响应式视口设置，适配移动设备 -->
+    <title>Document</title> <!-- 页面标题，显示在浏览器标签上 -->
+    <style> /* 内联样式开始：注意这里使用 CSS 注释而非 HTML 注释 */
+        .box{ /* 定义类 .box 的样式规则开始 */
+            width: 400px; /* 元素宽度设为 400 像素 */
+            border: 2px solid blueviolet; /* 设置 2px 实线边框，颜色为 blueviolet */
+            height: 300px; /* 元素高度设为 300 像素 */
+            margin: 100px; /* 元素外边距四周均为 100 像素 */
+        } /* .box 样式规则结束 */
+
+        p{ /* p 元素样式规则开始 */
+            text-align: left; /* 文本左对齐 */
+            text-decoration: underline; /* 添加下划线 */
+            /* text-decoration: line-through; */ /* 被注释的示例：添加删除线 */
+            /* text-decoration: overline; */ /* 被注释的示例：添加上划线 */
+            text-transform: uppercase; /* 将文本转换为大写显示 */
+            /* text-transform: lowercase; */ /* 被注释的示例：转换为小写 */
+            text-indent: 40px; /* 首行缩进 40 像素 */
+            /* text-indent: -40px; */ /* 被注释的示例：负值首行缩进 */
+        } /* p 样式规则结束 */
+
+        span{ /* span 元素样式规则开始 */
+            display: block; /* 将行内元素 span 设为块级元素，使其独占一行 */
+            text-align: center; /* 文本居中对齐 */
+        } /* span 样式规则结束 */
+    </style> /* 内联样式结束 */
+</head> <!-- 头部结束 -->
+<body> <!-- 文档主体开始 -->
+    <div class="box"> <!-- 一个使用 .box 样式的容器元素 -->
+        <span>我是span</span> <!-- span 元素内容；因 display:block 会独占一行并居中显示 -->
+        <p>新华社北京11月14日电（记者冯歆然、邵艺博）11月14日上午，国家主席习近平在北京人民大会堂会见来华进行国事访问的泰国国王哇集拉隆功。</p> <!-- 段落示例 -->
+    </div> <!-- .box 容器结束 -->
+</body> <!-- 文档主体结束 -->
+</html> <!-- HTML 文档结束 -->

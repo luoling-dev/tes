@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> <!-- 设置文档字符编码为 UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 响应式视口，适配移动设备 -->
+    <title>Document</title> <!-- 页面标题，显示在浏览器标签上 -->
+    <style>
+        .box{
+            width: 300px; /* 元素宽度 300 像素 */
+            height:300px; /* 元素高度 300 像素 */
+            background-color: lightgreen; /* 背景颜色：浅绿色 */
+        }
+        .box2{
+            width: 600px; /* 元素宽度 600 像素 */
+            height:600px; /* 元素高度 600 像素 */
+            background-image: url("图片.jpg"); /* 背景图片（相对路径） */
+            /* background-repeat: repeat-y; 纵向平铺（示例） */
+            /* background-repeat: no-repeat; 不平铺（示例） */
+            /* background-repeat: repeat-x; 横向平铺（示例） */
+            /* background-repeat: repeat; 横纵都平铺（示例） */
+            background-repeat: repeat; /* 当前设置：背景图横纵都平铺 */
+            border: 2px solid bisque; /* 边框：2px 实线，颜色 bisque */
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box"></div> <!-- 一个固定尺寸、带背景色的方块 -->
+    <div class="box2"></div> <!-- 一个带背景图片且重复平铺的容器 -->
+</body>
+</html>
