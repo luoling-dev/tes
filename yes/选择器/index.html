@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*通配符：初始化*/
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        /*标签选择器*/
+        p{
+            color: blue;
+        }
+        /*类选择器*/
+        .box{
+            background-color: pink;
+            width: 200px;
+            height: 200px;
+        }
+        .ptext{
+            color: orange;
+            font-size: 30px;
+        }
+        .uce{
+            text-align: center;
+        }
+        /*id选择器*/
+        #title{
+            color: greenyellow;
+            font-size: 30px;
+        }
+        /*组合选择器*/
+        .box1, .box2{
+            width: 200px;
+            height: 200px;
+        }
+        .box{
+            background-color: red;
+            
+        }
+        .box2{
+            background-color:rgb(37, 128, 207)
+        }
+        .box{
+            width: 200px;
+            height:200px;
+        }
+        .box3{
+            background-color: purple;
+        }
+        .box4{
+            background-color:aquamarine
+        }
+    </style>
+</head>
+<body>
+
+    <p>hello world</p>
+    <h3>我是标题</h3>
+    <p>我是一行文本</p>  
+    <div class="box">我是一个盒子1</div>
+    <div class="box">我是一个盒子2</div>
+    <p class="ptext uce">我是文本</p>
+    <h2 id="title">我是一个标题</h2>
+    <div class="box1"></div>
+    <div class="box2"></div>
+
+    <div class="box3 box"></div>
+    <div class="box4 box"></div>
+</body>
+</html>

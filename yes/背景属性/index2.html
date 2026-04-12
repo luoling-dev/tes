@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> /* 设置文档字符编码为 UTF-8 */
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> /* 响应式视口，适配移动设备 */
+    <title>Document</title> /* 页面标题，显示在浏览器标签上 */
+    <style>
+        p{
+            height: 200px; /* 段落高度为 200 像素 */
+        }
+        .box2{
+            width: 100%; /* 宽度占父容器的 100% */
+            height: 600px; /* 高度 600 像素 */
+            /* background-image: url("图片.jpg"); 设置背景图片属性 */
+            /* background-repeat: repeat-y; 纵向平铺 */
+            /* background-repeat: no-repeat; 不平铺 */
+            /* background-repeat: repeat-x; 横向平铺 */
+            /* background-repeat: repeat; 横向纵向都平铺 */
+            border: 2px solid bisque; /* 边框：2px 实线，颜色 bisque */
+            /* background-size: cover; 背景图片覆盖整个容器，可能会裁剪图片 */
+            /* background-size: contain; 背景图片完整显示在容器内，可能会有空白 */
+            /* background-position: left center; 背景图片位置：左中 */
+            /* background-attachment: fixed; 背景图片固定不动，内容滚动 */
+            /* background-attachment: scroll; 背景图片随内容滚动 */
+            background: url("图片.jpg") no-repeat center center / cover; /* 背景简写：图片路径、无平铺、居中显示、使用 cover 填充容器 */
+            /* 上行等价于:
+               background-image: url("图片.jpg");
+               background-repeat: no-repeat;
+               background-position: center center;
+               background-size: cover;
+            */
+        }
+    </style>
+</head>
+<body>
+    <div class="box2"></div> /* 带背景图的容器，height 决定图片显示高度 */
+    <p>hello</p> /* 多个示例段落（建议标签小写） */
+    <p>hello</p>
+    <p>hello</p>
+    <p>hello</p>
+    <p>hello</p>
+    <p>hello</p>
+</body>
+</html>

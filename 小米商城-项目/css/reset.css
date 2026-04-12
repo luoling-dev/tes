@@ -1,0 +1,153 @@
+#resetcss {
+  /* 基础重置：清除所有指定元素的默认边距和内边距 */
+  body,
+  div,
+  dl,
+  dt,
+  dd,
+  ul,
+  ol,
+  li,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  pre,
+  form,
+  fieldset,
+  legend,
+  i, /* 修正原始代码的 "ir" 拼写错误，应为图标常用的 i 标签 */
+  input,
+  button,
+  select,
+  textarea,
+  table,
+  blockquote,
+  q,
+  hr {
+    margin: 0;
+    padding: 0;
+  }
+
+  /* 页面基础样式：补全字体栈 + 基础属性 */
+  body {
+    text-align: center;
+    font-family: Helvetica Neue, Helvetica, Arial, Microsoft Yahei, Hiragino Sans GB, WenQuanYi Zen Hei, sans-serif; /* 补全中文字体栈，兼容不同系统 */
+    font-size: 16px; /* 基础字体大小，按需调整 */
+    line-height: 1.5; /* 舒适行高 */
+    color: #333; /* 基础文本色 */
+    background-color: #f1f1f1; /* 基础背景色 */
+    -webkit-font-smoothing: antialiased; /* 优化字体渲染 */
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* 列表重置：清除默认列表样式 */
+  ul,
+  ol,
+  li {
+    list-style: none;
+  }
+
+  /* 链接重置：清除下划线，继承父级颜色 */
+  a {
+    text-decoration: none;
+    color: inherit;
+    outline: none; /* 清除聚焦默认轮廓 */
+  }
+
+  /* 图片重置：消除边框 + 解决底部留白 + 响应式 */
+  img {
+    border: none;
+    vertical-align: middle; /* 解决图片底部留白 */
+    max-width: 100%; /* 响应式适配 */
+    height: auto; /* 保持宽高比 */
+  }
+
+  /* 标题重置：清除默认大小和粗体，按需自定义 */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-size: inherit;
+    font-weight: normal; /* 清除默认粗体 */
+  }
+
+  /* 表单元素重置：统一样式，清除默认外观 */
+  input,
+  button,
+  select,
+  textarea {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    color: inherit;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    appearance: none; /* 清除浏览器默认样式 */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+  }
+
+  /* 按钮重置：光标样式 */
+  button,
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"] {
+    cursor: pointer;
+  }
+
+  /* 文本域重置：仅允许垂直拉伸 */
+  textarea {
+    resize: vertical;
+    overflow: auto;
+  }
+
+  /* 表格重置：边框合并 */
+  table {
+    border-collapse: collapse;
+    border-spacing: 0;
+  }
+
+  /* 引用元素重置 */
+  blockquote,
+  q {
+    quotes: none;
+  }
+
+  blockquote::before,
+  blockquote::after,
+  q::before,
+  q::after {
+    content: '';
+    content: none;
+  }
+
+  /* 分割线重置 */
+  hr {
+    border: none;
+    border-top: 1px solid #eee;
+  }
+
+  /* 图标标签重置（匹配原始代码的 i 标签） */
+  i {
+    font-style: normal; /* 清除斜体，适配图标字体 */
+  }
+
+  /* 清除浮动类（按需使用） */
+  .clearfix::after {
+    content: '';
+    display: block;
+    clear: both;
+    visibility: hidden;
+    height: 0;
+  }
+
+  .clearfix {
+    zoom: 1; /* 兼容 IE6/7 */
+  }
+}

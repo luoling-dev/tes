@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*绝对定位：是相对于父级元素定位的 父级元素必须存在定位
+        如不存在则向上寻找具有定位的元素，如果都没有，则相对于浏览器的定位
+        */
+        .container{
+            width: 300px;
+            height: 300px;
+            border: 2px solid blue;
+            margin: 100px;
+            position: relative;
+        }
+        .box{
+            width: 100px;
+            height: 100px;
+            background-color: aqua;
+            position: absolute;
+            left: 50px;
+
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"></div>
+    </div>
+    
+</body>
+</html>

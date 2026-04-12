@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul li::before{
+            content:"我在前面";
+            color: aqua;
+        }
+        ul li::after{
+            content:"我在后面";
+            color: rgb(2, 61, 113);
+            
+        }
+    /*清除浮动*/
+        p::before{
+            content: "";
+            background-color: blue;
+            padding-left: 3px;
+        }
+    </style>
+</head>
+<body>
+    
+    <ul>
+        <li>洋洋</li>
+        <li>成龙</li>
+        <li>李世明</li>
+    </ul>
+    <p>新闻图片</p>
+</body>
+</html>

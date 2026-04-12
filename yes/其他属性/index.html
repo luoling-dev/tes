@@ -1,0 +1,39 @@
+<!DOCTYPE html> <!-- 声明文档类型为 HTML5 -->
+<html lang="en"> <!-- 根元素，lang 指定页面语言为英文 -->
+<head> <!-- 文档头部，包含元数据和样式等 -->
+    <meta charset="UTF-8"> <!-- 指定字符编码为 UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 响应式视口设置，适配移动设备 -->
+    <title>Document</title> <!-- 页面标题，显示在浏览器标签上 -->
+    <style> /* 内联样式开始，以下是 CSS 规则 */ 
+        *{ /* 通用选择器，选择所有元素并开始规则 */ 
+            margin: 0; /* 移除所有元素的默认外边距 */ 
+            padding: 0; /* 移除所有元素的默认内边距 */ 
+        } /* 通用选择器规则结束 */ 
+        .box{ /* 选择类名为 box 的元素，开始样式规则 */ 
+            width: 400px; /* 设置盒子宽度为 400 像素 */ 
+            height: 100px; /* 设置盒子高度为 100 像素 */ 
+            border: 2px solid blue; /* 设置 2px 实线蓝色边框 */ 
+            line-height: 100px; /* 行高设为 100px，使单行文本垂直居中 */ 
+            margin: 100px; /* 外边距四周为 100 像素 */ 
+            /* overflow: hidden; */ /* 注释：隐藏溢出内容（示例） */ 
+            /* overflow: scroll; */ /* 注释：总是显示滚动条（示例） */ 
+            /* overflow: auto; */ /* 注释：按需显示滚动条（示例） */ 
+            overflow: hidden; /* 当前设置：隐藏超出盒子范围的内容 */ 
+
+        } /* .box 规则结束 */ 
+        p{ /* 选择所有 p 元素，开始样式规则 */ 
+            letter-spacing: 10px; /* 设置字符间距为 10 像素 */ 
+            white-space: nowrap; /* 禁止换行，文本保持在一行 */ 
+            overflow: hidden; /* 隐藏超出容器的文本 */ 
+            text-overflow: ellipsis; /* 当文本溢出时显示省略号（需结合 nowrap 和 overflow:hidden） */ 
+            opacity: 0.5; /* 设置元素透明度为 50% */ 
+            
+        } /* p 规则结束 */ 
+    </style> <!-- 内联样式结束 -->
+</head> <!-- 头部结束 -->
+<body> <!-- 文档主体开始 -->
+    <div class="box"> <!-- 一个类名为 box 的容器，应用上面定义的样式 -->
+        <p>我是字符间距我是字符间距我是字符间距我是字符间距我是字符间距</p> <!-- 段落文本：会因为 nowrap 和 text-overflow 显示为单行并可能出现省略号 -->
+    </div> <!-- .box 容器结束 -->
+</body> <!-- 文档主体结束 -->
+</html> <!-- HTML 文档结束 -->

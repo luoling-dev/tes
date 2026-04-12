@@ -1,0 +1,50 @@
+<!DOCTYPE html> <!-- 声明文档类型为 HTML5 -->
+<html lang="en"> <!-- 根元素，lang 指定文档语言为英文 -->
+<head> <!-- 文档头部，包含元数据和样式 -->
+    <meta charset="UTF-8"> <!-- 指定字符编码为 UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 视口设置，适配移动设备 -->
+    <title>Document</title> <!-- 页面标题 -->
+    <style> /* 内联样式开始（在此块内请使用 CSS 注释） */ 
+        .container{ /* 容器：作为弹性盒子容器 */
+            width: 400px; /* 宽度 400 像素 */
+            height: 400px; /* 高度 400 像素 */
+            border: 2px solid blueviolet; /* 外边框，便于观察布局边界 */
+            display: flex; /* 启用弹性盒模型（flexbox） */
+            flex-direction: row; /* 主轴为水平方向（横向排列子项） */
+            justify-content:center; /* 主轴（水平）上将子项居中对齐 */
+            align-items: center; /* 交叉轴（垂直）上将子项居中对齐 */
+        }
+        .item{ /* 每个子项的通用样式 */
+            width: 100px; /* 子项宽度 100 像素 */
+            height: 100px; /* 子项高度 100 像素 */
+            color: brown; /* 文本颜色 */
+            font-size: 30px; /* 字体大小 */
+        }
+
+        .item:nth-child(1){ /* 选择第一个子项并应用特定样式 */
+            background-color:rgb(161, 83, 10); /* 背景颜色 */
+            /* flex-grow: 1; */ /* 可单独设置增长因子（被注释） */
+            flex: 2; /* flex 简写（flex-grow:2 flex-shrink:1 flex-basis:0）——占比更大 */
+        }
+        
+        .item:nth-child(2){ /* 第二个子项样式 */
+            background-color: yellow; /* 背景颜色 */
+            /* flex-grow: 1; */ /* 注释示例 */
+            flex: 1; /* 占比为1 */
+        }
+        .item:nth-child(3){ /* 第三个子项样式 */
+            background-color: green; /* 背景颜色 */
+            /* flex-grow: 1; */ /* 注释示例 */
+            flex: 1; /* 占比为1 */
+        }
+    </style> <!-- 内联样式结束 -->
+</head>
+<body> <!-- 页面主体开始 -->
+    <div class="container"> <!-- 弹性容器，包含三个 item 子元素 -->
+        <div class="item">1</div> <!-- 子项 1（内容“1”） -->
+        <div class="item">2</div> <!-- 子项 2（内容“2”） -->
+        <div class="item">3</div> <!-- 子项 3（内容“3”） -->
+    </div> <!-- 容器结束 -->
+    
+</body> <!-- 页面主体结束 -->
+</html> <!-- HTML 文档结束 -->

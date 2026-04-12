@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8"> <!-- 设置字符编码为UTF-8，支持中文 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 设置视口，适配移动设备 -->
+    <title>照片墙</title> <!-- 设置页面标题 -->
+    <style>
+        body {
+            background-color: pink; /* 设置页面背景颜色为浅灰色 */
+            font-family: Arial, sans-serif; /* 设置字体为Arial，备选sans-serif */
+            padding: 50px; /* 设置页面内边距为50像素 */
+        }
+
+        .photo-wall {
+            position: relative; /* 设置相对定位，作为子元素绝对定位的参考 */
+            width: 1200px; /* 增加宽度以容纳更多图片 */
+            height: 900px; /* 设置容器高度为900像素，提供更多空间 */
+            margin: 0 auto; /* 设置居中显示 */
+            overflow: visible; /* 设置溢出可见，确保放大后的图片不被裁剪 */
+        }
+
+        .photo {
+            position: absolute; /* 设置绝对定位，可以精确控制每张图片的位置 */
+            width: 300px; /* 设置图片容器宽度为300像素 */
+            height: 225px; /* 设置图片容器高度为225像素，保持4:3比例 */
+            border: 12px solid white; /* 设置12像素白色实线边框，模拟相框效果 */
+            box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3); /* 添加阴影效果，增强立体感 */
+            transition: all 0.3s ease; /* 设置所有属性变化的过渡效果，持续0.3秒 */
+            border-radius: 20px; /* 添加圆角效果 */
+            overflow: hidden; /* 隐藏超出边界的内容 */
+        }
+
+        /* 将部分图片设为圆形 */
+        .photo:nth-child(2n) {
+            border-radius: 50%; /* 圆形效果 */
+        }
+
+        /* 将部分图片设为不同圆角 */
+        .photo:nth-child(3n) {
+            border-radius: 40px; /* 更大圆角 */
+        }
+
+        .photo:hover {
+            transform: scale(3); /* 鼠标悬停时放大3倍 */
+            z-index: 100; /* 设置层级为100，确保放大后的图片在最上层 */
+            box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5); /* 增强阴影效果 */
+            border-radius: 20px; /* 悬停时统一使用圆角 */
+        }
+
+        .photo img {
+            width: 100%; /* 图片宽度占满容器 */
+            height: 100%; /* 图片高度占满容器 */
+            object-fit: cover; /* 保持图片比例并填充整个容器 */
+        }
+
+        /* 心形布局 - 上部左半部分 */
+        .photo:nth-child(1) {
+            top: 100px;
+            left: 200px;
+            transform: rotate(-20deg);
+        }
+
+        .photo:nth-child(2) {
+            top: 50px;
+            left: 450px;
+            transform: rotate(5deg);
+        }
+
+        .photo:nth-child(3) {
+            top: 100px;
+            left: 700px;
+            transform: rotate(15deg);
+        }
+
+        /* 心形布局 - 上部右半部分 */
+        .photo:nth-child(4) {
+            top: 200px;
+            left: 850px;
+            transform: rotate(20deg);
+        }
+
+        .photo:nth-child(5) {
+            top: 300px;
+            left: 950px;
+            transform: rotate(-10deg);
+        }
+
+        /* 心形布局 - 中间部分 */
+        .photo:nth-child(6) {
+            top: 350px;
+            left: 550px;
+            transform: rotate(0deg);
+        }
+
+        /* 心形布局 - 下部左半部分 */
+        .photo:nth-child(7) {
+            top: 500px;
+            left: 250px;
+            transform: rotate(-15deg);
+        }
+
+        .photo:nth-child(8) {
+            top: 600px;
+            left: 450px;
+            transform: rotate(10deg);
+        }
+
+        /* 心形布局 - 下部右半部分 */
+        .photo:nth-child(9) {
+            top: 500px;
+            left: 750px;
+            transform: rotate(15deg);
+        }
+
+        .photo:nth-child(10) {
+            top: 600px;
+            left: 600px;
+            transform: rotate(-10deg);
+        }
+    </style>
+</head>
+<body>
+    <h1>照片墙效果</h1> <!-- 页面主标题 -->
+    <div class="photo-wall"> <!-- 照片墙容器 -->
+        <div class="photo"> <!-- 第一张照片容器 -->
+            <img src="./meinv1.webp" alt="风景照片1"> <!-- 显示第一张图片 -->
+        </div>
+        <div class="photo"> <!-- 第二张照片容器 -->
+            <img src="./meinv2.webp" alt="风景照片2"> <!-- 显示第二张图片 -->
+        </div>
+        <div class="photo"> <!-- 第三张照片容器 -->
+            <img src="./meinv3.webp" alt="风景照片3"> <!-- 显示第三张图片 -->
+        </div>
+        <div class="photo"> <!-- 第四张照片容器 -->
+            <img src="./meinv4.webp" alt="风景照片4"> <!-- 显示第四张图片 -->
+        </div>
+        <div class="photo"> <!-- 第五张照片容器 -->
+            <img src="./meinv5.webp" alt="风景照片5"> <!-- 显示第五张图片 -->
+        </div>
+        <div class="photo"> <!-- 第六张照片容器 -->
+            <img src="./meinv6.webp" alt="风景照片6"> <!-- 显示第六张图片 -->
+        </div>
+        <div class="photo"> <!-- 第七张照片容器 -->
+            <img src="./meinv7.webp" alt="风景照片7"> <!-- 显示第七张图片 -->
+        </div>
+        <div class="photo"> <!-- 第八张照片容器 -->
+            <img src="./meinv8.webp" alt="风景照片8"> <!-- 显示第八张图片 -->
+        </div>
+        <div class="photo"> <!-- 第九张照片容器 -->
+            <img src="./meinv9.webp" alt="风景照片9"> <!-- 显示第九张图片 -->
+        </div>
+        <div class="photo"> <!-- 第十张照片容器 -->
+            <img src="./meinv10.webp" alt="风景照片10"> <!-- 显示第十张图片 -->
+        </div>
+    </div>
+</body>
+</html>
