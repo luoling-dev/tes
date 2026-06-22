@@ -1,0 +1,143 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.tabs {
+  display: inline-flex;
+  align-self: center;
+  gap: 0.25rem;
+  padding: 0.35rem;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--color-ink-faint);
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(6px);
+  font-family: var(--font-sans);
+}
+
+.tab {
+  padding: 0.4rem 1.1rem;
+  border-radius: var(--r-pill);
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  transition: all var(--d-fast) var(--ease-brush);
+}
+
+.tab:hover {
+  color: var(--color-vermillion);
+  transform: scale(1.05);
+}
+
+.tabActive {
+  background: var(--color-vermillion);
+  color: var(--text-on-red);
+}
+
+.tabActive:hover {
+  color: var(--text-on-red);
+}
+
+.scrollGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-5);
+}
+
+.poem {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding-top: var(--space-7);
+  transition: transform var(--d-med) var(--ease-brush),
+    box-shadow var(--d-med) var(--ease-brush);
+}
+
+.poem:hover {
+  transform: translateY(-3px);
+}
+
+.poemHeader {
+  text-align: center;
+  border-bottom: 1px dashed var(--color-ink-faint);
+  padding-bottom: var(--space-3);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  color: var(--text);
+  margin: 0;
+  letter-spacing: 0.1em;
+}
+
+.author {
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  margin: 0.4rem 0 0;
+  letter-spacing: 0.15em;
+}
+
+.vertical {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1rem;
+  padding: var(--space-4);
+  min-height: 220px;
+}
+
+.verticalLine {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  letter-spacing: 0.2em;
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  color: var(--text);
+  margin: 0;
+}
+
+.translation {
+  font-family: var(--font-serif);
+  font-size: var(--fs-base);
+  line-height: var(--lh-loose);
+  color: var(--text-muted);
+  text-indent: 2em;
+  margin: 0;
+  padding-block: var(--space-3);
+}
+
+.note {
+  font-family: var(--font-serif);
+  font-size: var(--fs-sm);
+  line-height: var(--lh-loose);
+  color: var(--text-muted);
+  margin: 0;
+  padding: var(--space-3);
+  background: var(--color-gold-soft);
+  border-radius: var(--r-md);
+}
+
+.noteLabel {
+  color: var(--color-gold);
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.2em;
+}
+
+.toggle {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.seal {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  filter: drop-shadow(0 4px 10px rgba(200, 16, 46, 0.4));
+  pointer-events: none;
+}

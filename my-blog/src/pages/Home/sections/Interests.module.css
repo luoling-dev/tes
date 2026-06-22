@@ -1,0 +1,74 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: var(--space-6) var(--space-4);
+  border-radius: var(--r-lg);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent);
+  border-color: rgba(45, 55, 72, 0.08);
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--d-fast) var(--ease-out);
+  cursor: default;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.emoji {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  font-size: 2.4rem;
+  background: var(--bg-card);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 0.4rem;
+  will-change: transform;
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  color: var(--text);
+  margin: 0;
+  font-weight: 600;
+}
+
+.cardDesc {
+  font-family: var(--font-brush);
+  font-size: var(--fs-lg);
+  color: var(--accent);
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* Color variants */
+.color-coral { --accent: var(--color-coral); --accent-soft: var(--color-coral-soft); }
+.color-gold { --accent: var(--color-gold); --accent-soft: var(--color-gold-soft); }
+.color-mint { --accent: var(--color-mint); --accent-soft: var(--color-mint-soft); }
+.color-sky { --accent: var(--color-sky); --accent-soft: var(--color-sky-soft); }
+.color-lavender { --accent: var(--color-lavender); --accent-soft: var(--color-lavender-soft); }
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 420px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

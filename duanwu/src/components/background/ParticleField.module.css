@@ -1,0 +1,12 @@
+.field {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-bg);
+  pointer-events: none;
+}
+
+.field > div,
+.field canvas {
+  width: 100% !important;
+  height: 100% !important;
+}

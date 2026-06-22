@@ -1,0 +1,155 @@
+.section {
+  display: flex;
+  flex-direction: column;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(300px, 1fr) minmax(280px, 1fr);
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.editor {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.editorTitle {
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  color: var(--text);
+  margin: 0;
+  letter-spacing: 0.08em;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+}
+
+.input {
+  padding: 0.6rem 0.85rem;
+  font-family: var(--font-serif);
+  font-size: var(--fs-base);
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--color-ink-faint);
+  border-radius: var(--r-md);
+  transition: border-color var(--d-fast) var(--ease-brush);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-vermillion);
+}
+
+.swatchGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chip {
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--color-ink-faint);
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.6);
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  transition: all var(--d-fast) var(--ease-brush);
+}
+
+.chip:hover {
+  border-color: var(--color-vermillion);
+  color: var(--color-vermillion);
+}
+
+.chipActive {
+  background: var(--color-vermillion);
+  color: var(--text-on-red);
+  border-color: var(--color-vermillion);
+}
+
+.chipActive:hover {
+  color: var(--text-on-red);
+}
+
+.colorChip {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 2px 6px rgba(26, 26, 26, 0.12);
+  transition: transform var(--d-fast) var(--ease-brush), box-shadow var(--d-fast) var(--ease-brush);
+}
+
+.colorChip:hover {
+  transform: scale(1.08);
+}
+
+.colorChipActive {
+  box-shadow: 0 0 0 3px var(--bg-paper), 0 0 0 5px var(--color-ink);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: var(--space-2);
+}
+
+.previewWrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+.previewLabel {
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  letter-spacing: 0.3em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.card {
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  filter: drop-shadow(0 12px 30px rgba(26, 26, 26, 0.15));
+  border-radius: var(--r-lg);
+  transition: filter var(--d-med) var(--ease-brush), transform var(--d-med) var(--ease-brush);
+}
+
+.card:hover {
+  filter: drop-shadow(0 16px 40px rgba(26, 26, 26, 0.2));
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

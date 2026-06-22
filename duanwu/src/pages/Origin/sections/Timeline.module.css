@@ -1,0 +1,127 @@
+.section {
+  display: flex;
+  flex-direction: column;
+}
+
+.list {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding: var(--space-5) 0;
+  margin: 0 auto;
+  max-width: 980px;
+  width: 100%;
+}
+
+.list::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 2px;
+  background: repeating-linear-gradient(180deg, var(--color-vermillion) 0 6px, transparent 6px 12px);
+  opacity: 0.55;
+}
+
+.item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: var(--space-4);
+  align-items: center;
+}
+
+.item[data-side='left'] .card {
+  grid-column: 1;
+  text-align: right;
+}
+
+.item[data-side='right'] .card {
+  grid-column: 3;
+  text-align: left;
+}
+
+.node {
+  grid-column: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--color-vermillion);
+  box-shadow: 0 0 0 4px var(--bg-paper), 0 0 0 6px rgba(200, 16, 46, 0.25);
+}
+
+.card {
+  background: rgba(253, 250, 240, 0.85);
+  border: 1px solid rgba(26, 26, 26, 0.08);
+  border-radius: var(--r-md);
+  padding: var(--space-4) var(--space-5);
+  box-shadow: var(--shadow-paper);
+  transition: transform var(--d-med) var(--ease-brush),
+    box-shadow var(--d-med) var(--ease-brush);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-paper-strong);
+}
+
+.era {
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  letter-spacing: 0.2em;
+  color: var(--color-vermillion);
+  margin: 0 0 0.25rem;
+  text-transform: uppercase;
+}
+
+.date {
+  color: var(--text-soft);
+  letter-spacing: 0.05em;
+  margin-left: 0.25rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  color: var(--text);
+  margin: 0 0 0.4rem;
+  letter-spacing: 0.05em;
+}
+
+.body {
+  font-family: var(--font-serif);
+  font-size: var(--fs-base);
+  line-height: var(--lh-loose);
+  color: var(--text-muted);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .list::before {
+    left: 18px;
+    transform: none;
+  }
+  .item,
+  .item[data-side='left'],
+  .item[data-side='right'] {
+    grid-template-columns: 36px 1fr;
+    gap: var(--space-3);
+  }
+  .item[data-side='left'] .card,
+  .item[data-side='right'] .card {
+    grid-column: 2;
+    text-align: left;
+  }
+  .node {
+    grid-column: 1;
+  }
+}

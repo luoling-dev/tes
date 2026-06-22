@@ -1,0 +1,31 @@
+.btn {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: var(--z-header);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-coral);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-coral);
+  transition: background var(--d-fast) var(--ease-out),
+    box-shadow var(--d-fast) var(--ease-out);
+}
+
+.btn:hover {
+  background: var(--color-coral-deep, #e94545);
+  box-shadow: 0 12px 30px rgba(255, 107, 107, 0.4);
+}
+
+@media (max-width: 768px) {
+  .btn {
+    bottom: 1.2rem;
+    right: 1.2rem;
+    width: 42px;
+    height: 42px;
+  }
+}

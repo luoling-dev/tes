@@ -1,0 +1,80 @@
+.page {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: var(--space-8) var(--content-pad) var(--space-9);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+}
+
+.intro {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  letter-spacing: 0.4em;
+  color: var(--color-vermillion);
+  margin: 0 0 var(--space-3);
+  text-transform: uppercase;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--fs-3xl);
+  color: var(--text);
+  margin: 0 0 var(--space-5);
+  letter-spacing: 0.04em;
+}
+
+.lead {
+  font-family: var(--font-serif);
+  font-size: var(--fs-md);
+  line-height: var(--lh-loose);
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.tabs {
+  display: inline-flex;
+  align-self: center;
+  gap: 0.25rem;
+  padding: 0.4rem;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--color-ink-faint);
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(6px);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tab {
+  padding: 0.55rem 1.4rem;
+  border-radius: var(--r-pill);
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  color: var(--text-muted);
+  transition: background var(--d-fast) var(--ease-brush), color var(--d-fast) var(--ease-brush);
+}
+
+.tab:hover {
+  color: var(--color-vermillion);
+  transform: scale(1.04);
+}
+
+.tabActive {
+  background: var(--color-vermillion);
+  color: var(--text-on-red);
+}
+
+.tabActive:hover {
+  color: var(--text-on-red);
+  transform: scale(1.04);
+}
+
+.panel {
+  width: 100%;
+}

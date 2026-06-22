@@ -1,0 +1,142 @@
+{
+  "page": {
+    "title": "粽子图鉴",
+    "subtitle": "南北甜咸 各擅胜场"
+  },
+  "intro": "一片箬叶，包尽南北。北方喜甜、以小枣豆沙为尊；南方好咸、以鲜肉蛋黄称豪。点击地图上各地标识，看一方水土养一方粽。",
+  "map": {
+    "heading": "中国粽子分布",
+    "subheading": "点击品尝",
+    "hint": "悬停或点击图标",
+    "axis": {
+      "sweet": "甜口",
+      "savory": "咸口",
+      "sweetness": "甜度",
+      "savoriness": "咸度",
+      "richness": "浓郁度"
+    }
+  },
+  "regions": [
+    {
+      "key": "jiaxing",
+      "name": "嘉兴鲜肉粽",
+      "region": "浙江 · 嘉兴",
+      "side": "savory",
+      "icon": "🐖",
+      "desc": "江南粽王。糯米拌酱油浸渍数小时，五花肉腌制入味，箬叶四角包裹，慢火久煮，肉汁浸润每一粒米。",
+      "ingredients": ["糯米", "五花肉", "酱油", "黄酒", "白糖"],
+      "taste": { "sweetness": 1, "savoriness": 5, "richness": 5 }
+    },
+    {
+      "key": "beijing",
+      "name": "北京小枣粽",
+      "region": "北京",
+      "side": "sweet",
+      "icon": "🌰",
+      "desc": "京味儿三角粽。糯米与黄黏米相间，缀以金丝小枣或豆沙，蒸熟蘸白糖食，朴素而怀旧。",
+      "ingredients": ["糯米", "黄黏米", "金丝小枣", "豆沙"],
+      "taste": { "sweetness": 5, "savoriness": 0, "richness": 2 }
+    },
+    {
+      "key": "guangdong",
+      "name": "广东咸肉粽",
+      "region": "广东 · 广州",
+      "side": "savory",
+      "icon": "🥚",
+      "desc": "广式裹蒸粽。料豪而粽大，糯米、绿豆、五花肉、咸蛋黄、栗子、虾米同入，一粽足饱一餐。",
+      "ingredients": ["糯米", "绿豆", "五花肉", "咸蛋黄", "栗子", "虾米"],
+      "taste": { "sweetness": 1, "savoriness": 5, "richness": 5 }
+    },
+    {
+      "key": "minnan",
+      "name": "闽南烧肉粽",
+      "region": "福建 · 厦门",
+      "side": "savory",
+      "icon": "🍤",
+      "desc": "闽南海派。糯米先炒至半熟，入卤肉、香菇、栗子、虾米，蒸毕淋以花生酱与甜辣酱，香气扑鼻。",
+      "ingredients": ["糯米", "卤肉", "香菇", "栗子", "虾米", "花生酱"],
+      "taste": { "sweetness": 2, "savoriness": 5, "richness": 5 }
+    },
+    {
+      "key": "yunnan",
+      "name": "云南火腿粽",
+      "region": "云南 · 宣威",
+      "side": "savory",
+      "icon": "🍖",
+      "desc": "宣威火腿粽，色金红、味咸甘。糯米配宣威火腿丁，蒸熟脂香入米，咸鲜回甘。",
+      "ingredients": ["糯米", "宣威火腿", "蛋黄"],
+      "taste": { "sweetness": 1, "savoriness": 5, "richness": 4 }
+    },
+    {
+      "key": "sichuan",
+      "name": "四川辣粽",
+      "region": "四川",
+      "side": "savory",
+      "icon": "🌶️",
+      "desc": "「巴蜀辣粽」糯米拌花椒、辣椒、五花肉，麻辣鲜香。佐糖醋蘸料，辣后回甘。",
+      "ingredients": ["糯米", "五花肉", "花椒", "辣椒"],
+      "taste": { "sweetness": 1, "savoriness": 4, "richness": 4 }
+    },
+    {
+      "key": "hainan",
+      "name": "海南定安粽",
+      "region": "海南 · 定安",
+      "side": "savory",
+      "icon": "🥥",
+      "desc": "热带风味。柊叶（非箬叶）包裹，馅有咸蛋黄、五花肉、海鸭蛋、虾仁，重达半斤。",
+      "ingredients": ["糯米", "海鸭蛋黄", "五花肉", "虾仁"],
+      "taste": { "sweetness": 0, "savoriness": 5, "richness": 5 }
+    },
+    {
+      "key": "suzhou",
+      "name": "苏式豆沙粽",
+      "region": "江苏 · 苏州",
+      "side": "sweet",
+      "icon": "🟣",
+      "desc": "苏式甜粽。豆沙细滑、糯米晶莹，缀以猪板油，化于齿间，甜而不腻。",
+      "ingredients": ["糯米", "红豆沙", "猪板油", "白糖"],
+      "taste": { "sweetness": 5, "savoriness": 0, "richness": 4 }
+    }
+  ],
+  "unwrap": {
+    "heading": "粽子开箱",
+    "subheading": "点一下闭粽，看看里面包了什么",
+    "cta": "点开粽子",
+    "wrap": "再包好",
+    "fillingLabel": "馅料",
+    "fillings": {
+      "jujube": "红枣",
+      "pork": "鲜肉",
+      "yolk": "咸蛋黄",
+      "bean": "豆沙"
+    }
+  },
+  "recipe": {
+    "heading": "在家包粽子",
+    "subheading": "一份简易家常方",
+    "yield": "约 12 只",
+    "time": "浸泡 4 小时 · 煮 2 小时",
+    "ingredients": {
+      "label": "用料",
+      "items": [
+        "圆糯米 1 斤",
+        "干箬叶 30 片",
+        "五花肉 半斤",
+        "酱油 3 大勺",
+        "黄酒 1 大勺",
+        "白糖 1 小勺",
+        "棉绳 1 卷"
+      ]
+    },
+    "steps": [
+      { "title": "浸泡", "body": "糯米清水浸泡 4 小时，箬叶温水泡软并洗净。" },
+      { "title": "腌肉", "body": "五花肉切大块，以酱油、黄酒、糖腌制 1 小时。" },
+      { "title": "拌米", "body": "糯米沥干，拌入腌肉余汁，颜色金黄。" },
+      { "title": "折叶", "body": "取两片箬叶平铺、错叠，折成漏斗状。" },
+      { "title": "装料", "body": "舀一勺糯米垫底，放一块五花肉，再以糯米填满。" },
+      { "title": "包扎", "body": "折叶覆顶，沿三角包紧，以棉绳十字捆牢。" },
+      { "title": "煮制", "body": "粽子下锅没过水面，大火煮沸后转小火，慢煮 2 小时。" },
+      { "title": "享用", "body": "稍凉拆绳，剥叶蘸糖或直食皆宜。" }
+    ]
+  }
+}

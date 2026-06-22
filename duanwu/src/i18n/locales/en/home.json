@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "eyebrow": "Fifth day of the fifth lunar month",
+    "title": "Duānwǔ Ānkāng",
+    "subtitle": "Fragrant zongzi, racing dragon boats — a thousand years of living tradition.",
+    "intro": "The Dragon Boat Festival (Duanwu) traces back more than two thousand years. Mourning the poet Qu Yuan's plunge into the Miluo River, the people of Chu rowed boats and cast zongzi into the water — and so the festival's customs were born.",
+    "ctaExplore": "Explore the Festival",
+    "ctaPlay": "Mini Games"
+  },
+  "countdown": {
+    "label": "Until Duanwu",
+    "today": "Duanwu today · Ankang!",
+    "units": { "days": "d", "hours": "h", "minutes": "m" }
+  },
+  "intro": {
+    "eyebrow": "—— Three Chapters ——",
+    "title": "A Millennial Festival",
+    "subtitle": "Three threads into the story",
+    "cards": [
+      { "title": "Origin", "body": "Qu Yuan's lament, the people of Chu, and a thousand-year echo by the river." },
+      { "title": "Customs", "body": "Wrapping zongzi, racing dragon boats, mugwort at doors, fragrant sachets, realgar wine." },
+      { "title": "Poetry", "body": "From Lisao to Su Shi — the festival lives in ink and brush." }
+    ]
+  },
+  "quickLinks": {
+    "eyebrow": "—— Guide ——",
+    "title": "Festival Guide",
+    "subtitle": "Step into every facet of Duanwu",
+    "items": [
+      { "title": "Origin", "desc": "Qu Yuan, the Miluo, the source of every Duanwu custom.", "to": "/origin" },
+      { "title": "Six Customs", "desc": "Zongzi · Boats · Mugwort · Sachets · Threads · Wine", "to": "/customs" },
+      { "title": "Zongzi Atlas", "desc": "Sweet & savory · regional varieties · all in one map", "to": "/zongzi" },
+      { "title": "Regional Duanwu", "desc": "Beijing · Jiangnan · Lingnan · Minnan · Bashu · Islands — ten places, one scroll.", "to": "/regions" },
+      { "title": "Poetry", "desc": "From Lisao to Su Shi — a millennium of brush and ink.", "to": "/poetry" },
+      { "title": "Mini Games", "desc": "Trivia · Dragon-boat race · Sachet DIY", "to": "/games" },
+      { "title": "Blessings", "desc": "Craft your own Duanwu greeting card", "to": "/blessings" }
+    ]
+  }
+}

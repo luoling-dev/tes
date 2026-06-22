@@ -1,0 +1,88 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-5);
+  padding: var(--space-7) var(--space-4);
+  background: rgba(253, 250, 240, 0.65);
+  border-radius: var(--r-xl);
+  border: 1px solid rgba(26, 26, 26, 0.06);
+  width: 100%;
+  max-width: 720px;
+}
+
+.target {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 280px;
+  height: 280px;
+  border-radius: var(--r-pill);
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.15), transparent 70%);
+  cursor: pointer;
+  transition: transform var(--d-fast) var(--ease-brush);
+}
+
+.target:hover {
+  transform: translateY(-4px);
+}
+
+.spark {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: radial-gradient(circle, #ffd700 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.actions {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.fillings {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+}
+
+.fillingsLabel {
+  margin: 0 0.4rem 0 0;
+  color: var(--text-muted);
+}
+
+.fillingBtn {
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--color-ink-faint);
+  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.5);
+  transition: all var(--d-fast) var(--ease-brush);
+}
+
+.fillingBtn:hover {
+  color: var(--color-vermillion);
+  border-color: var(--color-vermillion);
+}
+
+.fillingActive {
+  color: var(--text-on-red);
+  background: var(--color-vermillion);
+  border-color: var(--color-vermillion);
+}
+
+.fillingActive:hover {
+  color: var(--text-on-red);
+}

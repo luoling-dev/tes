@@ -1,0 +1,47 @@
+{
+  "page": {
+    "title": "祝福贺卡",
+    "subtitle": "亲手定制 · 一字一情"
+  },
+  "intro": "选一句祝福，配上色彩与字体，写下你的端午心意。可下载图片、可复制文字，赠予所念之人。",
+  "editor": {
+    "title": "编辑你的贺卡",
+    "recipientLabel": "致",
+    "recipientPlaceholder": "亲爱的家人",
+    "senderLabel": "落款",
+    "senderPlaceholder": "署上你的名字",
+    "messageLabel": "祝福语",
+    "templateLabel": "模板",
+    "colorLabel": "色彩",
+    "fontLabel": "字体",
+    "previewLabel": "预览",
+    "senderSep": "——"
+  },
+  "templates": [
+    { "id": "ankang", "name": "端午安康", "message": "粽香飘远 龙舟竞渡 愿君端午安康 顺遂如意" },
+    { "id": "manchang", "name": "粽香满堂", "message": "一粽万缕 香满堂前 愿福气如这粽香 长长久久" },
+    { "id": "longzhou", "name": "龙舟竞发", "message": "桨起千江 鼓动八方 愿你乘风破浪 万事顺遂" },
+    { "id": "wuyue", "name": "五月榴红", "message": "五月榴花照眼明 端阳粽叶寄深情 愿君平安喜乐 岁岁相承" },
+    { "id": "aiye", "name": "艾叶清芬", "message": "艾叶清芬 菖蒲为剑 愿君岁岁安宁 百事无虞" },
+    { "id": "xiangnang", "name": "香囊系腕", "message": "五色丝线 香囊系腕 愿你身随风暖 心向春长" },
+    { "id": "jiangnan", "name": "江南端午", "message": "烟雨江南 一蓑一笠 一江碧水 一心如莲 愿君处世无尘" },
+    { "id": "tongfeng", "name": "千里同风", "message": "千里同风 万家共节 愿天下知己 共此良辰" }
+  ],
+  "colors": [
+    { "id": "vermillion", "name": "朱红" },
+    { "id": "gold", "name": "金黄" },
+    { "id": "jade", "name": "翠绿" }
+  ],
+  "fonts": [
+    { "id": "display", "name": "书法体" },
+    { "id": "serif", "name": "宋体" },
+    { "id": "brush", "name": "行草" }
+  ],
+  "actions": {
+    "download": "下载为图片",
+    "copyText": "复制祝福语",
+    "copied": "已复制到剪贴板",
+    "randomize": "随机搭配",
+    "reset": "重置"
+  }
+}

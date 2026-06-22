@@ -1,0 +1,163 @@
+.section {
+  display: flex;
+  flex-direction: column;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(320px, 1fr) minmax(280px, 380px);
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.mapWrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.map {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  filter: drop-shadow(0 4px 10px rgba(26,26,26,0.08));
+}
+
+.pin:hover circle {
+  filter: brightness(1.1);
+}
+
+.legend {
+  display: inline-flex;
+  gap: 1rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid var(--color-ink-faint);
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+}
+
+.legendItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.legendItem::before {
+  content: '';
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.legendSweet { color: #d4a017; }
+.legendSavory { color: #c8102e; }
+
+.detail {
+  text-align: left;
+  position: sticky;
+  top: 80px;
+  transition: transform var(--d-med) var(--ease-brush);
+}
+
+.detail:hover {
+  transform: translateY(-2px);
+}
+
+.region {
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  letter-spacing: 0.3em;
+  color: var(--color-vermillion);
+  margin: 0 0 0.25rem;
+  text-transform: uppercase;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  color: var(--text);
+  margin: 0 0 var(--space-3);
+  letter-spacing: 0.08em;
+}
+
+.desc {
+  font-family: var(--font-serif);
+  font-size: var(--fs-base);
+  line-height: var(--lh-loose);
+  color: var(--text-muted);
+  margin: 0 0 var(--space-4);
+}
+
+.ingredients {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: var(--space-4);
+}
+
+.ingredient {
+  display: inline-flex;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--r-pill);
+  background: var(--color-gold-soft);
+  border: 1px solid rgba(212, 160, 23, 0.4);
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+  color: var(--text);
+  letter-spacing: 0.05em;
+}
+
+.tasteBars {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.taste {
+  display: grid;
+  grid-template-columns: 5rem 1fr 2.5rem;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tasteLabel {
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+}
+
+.tasteTrack {
+  height: 8px;
+  background: rgba(26, 26, 26, 0.08);
+  border-radius: var(--r-pill);
+  overflow: hidden;
+}
+
+.tasteFill {
+  height: 100%;
+  border-radius: var(--r-pill);
+  transition: width var(--d-med) var(--ease-brush);
+}
+
+.tasteValue {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  text-align: right;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .detail {
+    position: static;
+  }
+}

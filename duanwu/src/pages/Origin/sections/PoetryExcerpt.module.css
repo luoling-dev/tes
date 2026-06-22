@@ -1,0 +1,52 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.panel {
+  width: 100%;
+  max-width: 760px;
+  text-align: center;
+}
+
+.poem {
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.face {
+  display: none;
+}
+
+.poem:not(.flipped) .face:first-child,
+.poem.flipped .face.back {
+  display: block;
+}
+
+.line {
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  letter-spacing: 0.12em;
+  color: var(--text);
+  margin: 0.4rem 0;
+  line-height: 1.7;
+}
+
+.trans {
+  font-family: var(--font-serif);
+  font-size: var(--fs-base);
+  line-height: var(--lh-loose);
+  color: var(--text-muted);
+  margin: 0;
+  padding: 0 var(--space-3);
+}
+
+.toggle {
+  margin-top: var(--space-4);
+  display: flex;
+  gap: 0.6rem;
+  justify-content: center;
+}

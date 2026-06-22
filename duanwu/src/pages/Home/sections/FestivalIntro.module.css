@@ -1,0 +1,56 @@
+.section {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: var(--space-8) var(--content-pad);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  text-align: center;
+  height: 100%;
+  padding-block: var(--space-6);
+  transition: transform var(--d-med) var(--ease-brush),
+    box-shadow var(--d-med) var(--ease-brush);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.index {
+  font-family: var(--font-brush);
+  font-size: 3rem;
+  color: var(--color-vermillion);
+  opacity: 0.6;
+  line-height: 1;
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  margin: 0;
+  letter-spacing: 0.1em;
+  color: var(--text);
+}
+
+.cardBody {
+  font-family: var(--font-serif);
+  font-size: var(--fs-base);
+  line-height: var(--lh-loose);
+  color: var(--text-muted);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

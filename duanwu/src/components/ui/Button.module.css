@@ -1,0 +1,82 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--r-pill);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  white-space: nowrap;
+  transition:
+    transform var(--d-fast) var(--ease-brush),
+    background var(--d-fast) var(--ease-brush),
+    color var(--d-fast) var(--ease-brush),
+    box-shadow var(--d-fast) var(--ease-brush),
+    border-color var(--d-fast) var(--ease-brush);
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.sm {
+  padding: 0.4rem 0.95rem;
+  font-size: var(--fs-sm);
+}
+
+.md {
+  padding: 0.6rem 1.35rem;
+  font-size: var(--fs-base);
+}
+
+.lg {
+  padding: 0.85rem 1.9rem;
+  font-size: var(--fs-md);
+}
+
+.primary {
+  background: var(--color-vermillion);
+  color: var(--text-on-red);
+  box-shadow: 0 4px 18px rgba(200, 16, 46, 0.25);
+}
+
+.primary:hover {
+  background: var(--color-vermillion-dark);
+  box-shadow: 0 8px 24px rgba(200, 16, 46, 0.35);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--color-ink);
+}
+
+.ghost:hover {
+  background: var(--color-ink);
+  color: var(--bg-paper);
+}
+
+.gold {
+  background: linear-gradient(135deg, #ffd76b, #d4a017);
+  color: var(--text-on-gold);
+  box-shadow: 0 4px 18px rgba(212, 160, 23, 0.3);
+}
+
+.gold:hover {
+  box-shadow: 0 8px 24px rgba(212, 160, 23, 0.45);
+  transform: translateY(-1px);
+}
+
+.seal {
+  background: var(--color-vermillion);
+  color: var(--text-on-red);
+  border-radius: var(--r-md);
+  letter-spacing: 0.2em;
+  padding: 0.55rem 1.2rem;
+  box-shadow: var(--shadow-seal);
+  font-family: var(--font-display);
+}

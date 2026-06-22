@@ -1,0 +1,29 @@
+.shell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+  z-index: var(--z-content);
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.page {
+  width: 100%;
+}
+
+.fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-8) var(--content-pad);
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  color: var(--text-muted);
+  letter-spacing: 0.3em;
+}

@@ -1,0 +1,49 @@
+{
+  "page": {
+    "title": "Origin & Qu Yuan",
+    "subtitle": "A leap into the Miluo — a memory that lasted millennia."
+  },
+  "story": {
+    "heading": "Qu Yuan and the Miluo",
+    "paragraphs": [
+      "Qu Yuan (c. 340–278 BCE), a noble of the Chu state during the Warring States period, was a young prodigy of letters and law. He served as Zuo Tu (Left Counselor) and San Lü Da Fu — urging alliance with Qi to resist Qin, championing the worthy, and reforming the statutes. For a time he stood at the heart of the court.",
+      "Then Qin's chancellor Zhang Yi lured Chu with a false promise of six hundred li of land at Shang-Yu, convincing the king to break with Qi. Qu Yuan protested forcefully and was slandered by the faction of Zilan and Jin Shang. Pushed out of court, he watched as King Huai of Chu entered Qin and never returned, dying in foreign captivity.",
+      "Exiled the first time to Han-bei, Qu Yuan poured his grief into the great works traditionally attributed to this period — Jiu Zhang, Tian Wen, Jiu Ge. Each river, each mountain became a vessel for his loyalty; each line, a meditation. His sao-style verse became the source from which later Chinese poetry flowed.",
+      "When King Qingxiang acceded — listening to small men and dismissing the worthy — Qu Yuan was exiled again, this time into the marshlands of the Yuan and Xiang rivers. He wandered the riverbanks, gaunt and weather-worn, chanting verse. A fisherman urged him to bend with the dirty current; he would not.",
+      "In 278 BCE, Qin's general Bai Qi sacked Ying, the Chu capital. The ancestral shrines fell; the land lay in pieces. Grief-stricken, Qu Yuan embraced a stone and drowned himself in the Miluo River — on the fifth day of the fifth lunar month. A loyal soul went to the river, and a thousand-year tradition was born.",
+      "Villagers along the river rowed out to find him. Fearing dragons in the water would devour his body, they wrapped glutinous rice in bamboo leaves and tossed the parcels into the river as offerings — the seeds of dragon-boat racing and zongzi-making, and the origin of every Duanwu custom that followed."
+    ],
+    "quote": "The road ahead is long and winding — yet I shall search high and low.",
+    "quoteFrom": "— Qu Yuan, Lisao"
+  },
+  "timeline": {
+    "heading": "A Festival Through Time",
+    "subheading": "From antiquity to today",
+    "items": [
+      { "era": "Antiquity", "date": "Prehistoric", "title": "Dragon-totem rite", "body": "Modern scholar Wen Yiduo argued, in his Duanwu Kao, that Duanwu began as a dragon-totem rite of the Wu-Yue tribes — far older than the Qu Yuan tradition." },
+      { "era": "Warring States · Chu", "date": "4th c. BCE", "title": "The seed of ritual", "body": "The fifth month was deemed inauspicious. Bathing in iris water and hanging mugwort to ward off disease were already folk customs in Chu." },
+      { "era": "Late Warring States", "date": "278 BCE", "title": "Qu Yuan's plunge", "body": "He embraces a stone and drowns in the Miluo. People row boats and cast rice to protect his soul." },
+      { "era": "Han–Wei", "date": "1st–3rd c. CE", "title": "Customs converge", "body": "Boat racing and zongzi-eating enter written records; realgar wine and five-color threads spread." },
+      { "era": "High Tang", "date": "8th c. CE", "title": "Festival of the court", "body": "Emperor Xuanzong of Tang held grand Duanwu banquets and distributed zongzi, mugwort figures, and five-color threads. The Tang Liu Dian records the imperial gift of colored robes to officials on the fifth day of the fifth month." },
+      { "era": "Song", "date": "10th–13th c. CE", "title": "Crystallized as a festival", "body": "Duanwu becomes a nationwide holiday — celebrated in court and country alike; zongzi grow varied, dragon boats grow grand, and poets leave behind enduring verse." },
+      { "era": "Ming–Qing", "date": "14th–19th c. CE", "title": "Customs flourish", "body": "Sachets, realgar dotted on foreheads, talismans of Zhang Daoling and Zhong Kui, herb contests — a hundred regional variations bloom." },
+      { "era": "Republican era", "date": "1939", "title": "Poets' Day", "body": "Wartime intellectuals proclaimed Duanwu as Poets' Day — honoring Qu Yuan and rallying patriotic spirit. The tradition continues alongside the festival to this day." },
+      { "era": "Modern", "date": "2009", "title": "World Heritage", "body": "UNESCO inscribes the Dragon Boat Festival on the Representative List of the Intangible Cultural Heritage of Humanity." }
+    ]
+  },
+  "poem": {
+    "eyebrow": "—— From the Chu Ci ——",
+    "heading": "From the Lisao",
+    "lines": [
+      "Scion of high Yang am I — Boyong was my father's name.",
+      "Born when the sun's reins met the Trigram of Inception,",
+      "On the day Geng-Yin I came into the world.",
+      "My father examined the moment of my birth,",
+      "And bestowed on me a name of grace:",
+      "'Just Pattern' for given name, 'Soul Mean' for style."
+    ],
+    "translation": "A descendant of the High Lord Gaoyang, my father named me with care, divining at my birth: he gave me 'Zhengze' (Just Pattern) as name and 'Lingjun' (Soul Mean) as style. With inner beauty given by birth, I have honed my outer virtue.",
+    "toggleZh": "原文",
+    "toggleEn": "Translation"
+  }
+}

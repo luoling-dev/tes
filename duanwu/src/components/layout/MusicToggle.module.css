@@ -1,0 +1,27 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--color-ink-faint);
+  background: rgba(255, 255, 255, 0.4);
+  color: var(--text-muted);
+  backdrop-filter: blur(4px);
+  cursor: pointer;
+  transition: color var(--d-fast) var(--ease-brush),
+    border-color var(--d-fast) var(--ease-brush),
+    background var(--d-fast) var(--ease-brush);
+}
+
+.btn:hover {
+  color: var(--color-vermillion);
+  border-color: var(--color-vermillion);
+}
+
+.btnOn {
+  color: var(--color-vermillion);
+  border-color: var(--color-vermillion);
+  background: var(--color-vermillion-soft);
+}

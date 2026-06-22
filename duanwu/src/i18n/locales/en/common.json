@@ -1,0 +1,64 @@
+{
+  "site": {
+    "brand": "Duānwǔ",
+    "brandSub": "Ānkāng",
+    "title": "Duanwu Ankang · Dragon Boat Festival Culture Site",
+    "skipToContent": "Skip to main content"
+  },
+  "nav": {
+    "home": "Home",
+    "origin": "Origin",
+    "customs": "Customs",
+    "zongzi": "Zongzi",
+    "regions": "Regions",
+    "poetry": "Poetry",
+    "games": "Games",
+    "blessings": "Blessings",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "lang": {
+    "label": "Language",
+    "zh": "中",
+    "en": "EN",
+    "switchTo": "Switch to {{lang}}"
+  },
+  "music": {
+    "label": "Background music",
+    "on": "Turn music off",
+    "off": "Turn music on",
+    "unavailable": "Audio file not ready"
+  },
+  "actions": {
+    "next": "Next",
+    "prev": "Previous",
+    "back": "Back",
+    "close": "Close",
+    "restart": "Play again",
+    "start": "Start",
+    "save": "Save",
+    "download": "Download",
+    "copy": "Copy",
+    "copied": "Copied",
+    "random": "Random",
+    "share": "Share",
+    "play": "Start playing",
+    "tryAgain": "Try again",
+    "knowMore": "Learn more",
+    "viewAll": "View all"
+  },
+  "footer": {
+    "credit": "Made to celebrate Chinese heritage",
+    "year": "© {{year}} Duanwu Ankang",
+    "madeWith": "Designed in traditional Chinese aesthetic · honoring a thousand-year tradition",
+    "linksTitle": "Festival Guide"
+  },
+  "errors": {
+    "notFoundTitle": "Lost",
+    "notFoundDesc": "The page you seek has drifted east with the river.",
+    "goHome": "Back to home"
+  },
+  "meta": {
+    "loading": "Loading…"
+  }
+}

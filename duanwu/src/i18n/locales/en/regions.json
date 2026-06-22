@@ -1,0 +1,133 @@
+{
+  "page": {
+    "title": "Regional Duanwu",
+    "subtitle": "Different in custom — one in spirit."
+  },
+  "intro": "A single date, a thousand observances. Old Beijing eats five-poison cakes; Lingnan boils alkaline zongzi; Minnan balances eggs at noon; Miluo, in Hunan, is the festival's homeland. Eight places — a glimpse of Duanwu's breadth.",
+  "items": [
+    {
+      "key": "beijing",
+      "name": "Beijing",
+      "tag": "Old capital",
+      "icon": "京",
+      "accent": "red",
+      "blurb": "Five-poison cakes, realgar talismans, long-life threads — old Beijing's day in a glance.",
+      "detail": "Old Beijing's Duanwu meant gathering noon water, pasting five-poison talismans, and tying long-life threads. Families baked 'wudu' cakes — surfaces stamped with snakes, scorpions, centipedes — to repel pestilence by likeness. Children had the character 王 (king) painted on the forehead in realgar, with copper coins and small locks at the chest and five-color threads at the wrist. Zongzi were sweet: jujube, red bean, candied date.",
+      "customs": [
+        "Wudu cakes: stamped with the five poisons",
+        "Copper coins and embroidered mugwort tigers for children",
+        "Realgar 王 on the forehead — warding off insects and snakes",
+        "Sweet zongzi: jujube, red bean, candied date"
+      ]
+    },
+    {
+      "key": "jiangzhe",
+      "name": "Jiangzhe",
+      "tag": "Misty water towns",
+      "icon": "苏",
+      "accent": "jade",
+      "blurb": "Jiaxing pork zongzi, Suzhou boats, Shaoxing yellow wine — the festival at its richest in Jiangnan.",
+      "detail": "Jiangnan's Duanwu falls just as the plum rains lift. Jiaxing's pork zongzi — pork belly marinated for hours, rice soaked in soy and slow-boiled — is the king of Jiangnan. Suzhou races dragon boats on the Xu and Wuzhong rivers. Shaoxing takes aged yellow wine with realgar. Hangzhou and Huzhou tie mugwort and calamus into wreaths for the door.",
+      "customs": [
+        "Jiaxing pork zongzi — the king of Jiangnan savory",
+        "Suzhou boats on the Xu and Wuzhong",
+        "Shaoxing yellow wine with realgar",
+        "Hangzhou: mugwort and calamus wreaths"
+      ]
+    },
+    {
+      "key": "guangdong",
+      "name": "Guangdong",
+      "tag": "Lingnan",
+      "icon": "粤",
+      "accent": "gold",
+      "blurb": "Alkaline zongzi, washing in dragon-boat water, noon-hour prayers — Duanwu thrives by the rivers.",
+      "detail": "Cantonese Duanwu lives on water. Alkaline zongzi (huishui zong) soak rice in lye from rice-straw ash, steam to amber, and are eaten with sugar — clean and crisp. Every village has its own boat; before the festival, an elaborate cycle of rites — 'raising the dragon,' 'inviting the dragon,' 'gathering greens,' the 'dragon-boat banquet' — unfolds. Washing in river water at noon ('dragon-boat water') is said to bring a year of well-being.",
+      "customs": [
+        "Alkaline zongzi: golden, dipped in sugar",
+        "Village dragon-boat racing",
+        "Bathing in dragon-boat water at noon",
+        "Noon water (wushi shui): drawn at the purest hour"
+      ]
+    },
+    {
+      "key": "minnan",
+      "name": "Minnan",
+      "tag": "Sea-wind coast",
+      "icon": "闽",
+      "accent": "red",
+      "blurb": "Alkaline zongzi, balanced eggs, jianduei to patch the sky — once a year by the sea wind.",
+      "detail": "In southern Fujian, alkaline zongzi (jian zong) — dipped in honey or sugar — get their amber color and chewy bite from lye water. 'Jianduei to patch the sky' refers to fried rice balls eaten around Duanwu: legend says Nü Wa used such dumplings to patch the sky. Balancing an egg at solar noon — when yang energy peaks — is a Minnan/Taiwan shared rite of fortune.",
+      "customs": [
+        "Alkaline zongzi: dipped in honey or sugar",
+        "Jianduei (fried rice balls) — 'patching the sky'",
+        "Egg-balancing at solar noon",
+        "Dragon boats: Quanzhou, Xiamen, Zhangzhou"
+      ]
+    },
+    {
+      "key": "miluo",
+      "name": "Miluo, Hunan",
+      "tag": "Festival's homeland",
+      "icon": "湘",
+      "accent": "red",
+      "blurb": "Casting zongzi to the river, racing in the homeland — Duanwu on the Miluo has its own gravity.",
+      "detail": "Miluo, Hunan, is the source. The Qu Yuan Shrine stands on the river; each year a great rite is held — invocations, boats, soul-summoning banners, zongzi cast into the water. Miluo's boats are 'phoenix-headed,' with thundering drums and tight crews. The old custom of 'racing for the prize' continues — the winner takes the silk. Zongzi here are 'pillow zongzi': long cylinders wrapped in indocalamus leaves.",
+      "customs": [
+        "Qu Yuan Shrine rite: on Duanwu day",
+        "Casting zongzi into the river — a millennial rite",
+        "Pillow zongzi: long cylinders, indocalamus wrap",
+        "Boat-race for the prize"
+      ]
+    },
+    {
+      "key": "sichuan",
+      "name": "Bashu (Sichuan & Chongqing)",
+      "tag": "Western mountains",
+      "icon": "蜀",
+      "accent": "jade",
+      "blurb": "Plain rice zongzi, calamus bath, gathering the hundred herbs — a quieter Duanwu in the hills.",
+      "detail": "In Bashu, zongzi are usually 'white-rice' — plain glutinous rice dipped in white or brown sugar, sparse and natural. Country households boil calamus into a 'fragrant bath' to drive off miasma. Gathering and drying medicinal herbs on Duanwu is an old folk practice. Children carry small sachets of atractylodes and angelica — crisp, cool fragrance.",
+      "customs": [
+        "Plain rice zongzi, dipped in sugar",
+        "Calamus 'fragrant bath' to drive off miasma",
+        "Gathering and drying herbs",
+        "Atractylodes sachets for children"
+      ]
+    },
+    {
+      "key": "xianggang",
+      "name": "Tai O, Hong Kong",
+      "tag": "Island rite",
+      "icon": "港",
+      "accent": "gold",
+      "blurb": "Floating dragons through stilt-houses — Tai O's Duanwu winds through the water lanes.",
+      "detail": "Tai O on Lantau Island has held its century-old 'dragon-boat water parade' on Duanwu: a dragon boat tows small skiffs bearing the deities of Hung Shing, Kwan Tai, and Tin Hau through the water lanes between stilt houses, with incense and joss paper offered along the way for peace by land and sea. The custom is inscribed on China's national intangible-heritage list.",
+      "customs": [
+        "Dragon-boat water parade through the stilt houses",
+        "Towing skiffs bearing temple deities",
+        "Village festivities among the stilt houses",
+        "Guo zheng zong: Hong Kong savory zongzi"
+      ]
+    },
+    {
+      "key": "taiwan",
+      "name": "Taiwan",
+      "tag": "Island custom",
+      "icon": "台",
+      "accent": "red",
+      "blurb": "Balanced eggs, noon water, five-color threads — Duanwu in a sea-wind cadence.",
+      "detail": "Taiwan inherits most of its Duanwu from Minnan. Egg-balancing at solar noon is an island-wide game — the egg standing means good fortune. 'Noon water' is said to be the year's purest, drawn for tea, washing, and brewing. Sachets, five-color threads, and dragon-boat races are common — Tainan's Anping, Lukang in Changhua, and the Erlong village in Yilan all hold famous races. Northern zongzi are steamed, southern ones boiled.",
+      "customs": [
+        "Egg-balancing at solar noon",
+        "Noon water — for tea, washing, brewing",
+        "Sachets and five-color threads",
+        "Steamed in the north, boiled in the south"
+      ]
+    }
+  ],
+  "modal": {
+    "customsLabel": "Key customs",
+    "detailLabel": "Notes on place"
+  }
+}

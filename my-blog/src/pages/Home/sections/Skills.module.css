@@ -1,0 +1,162 @@
+.filterRow {
+  display: inline-flex;
+  align-self: center;
+  margin: 0 auto var(--space-6);
+  padding: 0.35rem;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--color-ink-faint);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-sm);
+  gap: 0.25rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.filterBtn {
+  padding: 0.4rem 1.1rem;
+  border-radius: var(--r-pill);
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  transition: all var(--d-fast) var(--ease-out);
+}
+
+.filterBtn:hover {
+  color: var(--color-coral);
+}
+
+.filterActive {
+  background: var(--color-coral);
+  color: var(--text-on-coral);
+}
+
+.filterActive:hover {
+  color: var(--text-on-coral);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+.card {
+  padding: var(--space-4);
+  border-radius: var(--r-md);
+  background: var(--bg-card);
+  border: 1px solid var(--color-ink-faint);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--d-fast) var(--ease-out),
+    box-shadow var(--d-fast) var(--ease-out);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.7rem;
+}
+
+.cardIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--r-md);
+  background: var(--accent-soft);
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.cardMeta {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.cardName {
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  color: var(--text);
+  margin: 0;
+  font-weight: 600;
+}
+
+.cardCat {
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+  color: var(--text-soft);
+  margin: 0;
+  letter-spacing: 0.1em;
+}
+
+.cardLevel {
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  color: var(--accent);
+  font-weight: 600;
+  background: var(--accent-soft);
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--r-pill);
+}
+
+.barTrack {
+  height: 8px;
+  background: var(--color-ink-faint);
+  border-radius: var(--r-pill);
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-end, var(--accent)));
+  border-radius: var(--r-pill);
+}
+
+/* Color variants per skill */
+.color-coral {
+  --accent: var(--color-coral);
+  --accent-soft: var(--color-coral-soft);
+  --accent-end: var(--color-gold);
+}
+
+.color-gold {
+  --accent: var(--color-gold);
+  --accent-soft: var(--color-gold-soft);
+  --accent-end: var(--color-coral);
+}
+
+.color-mint {
+  --accent: var(--color-mint);
+  --accent-soft: var(--color-mint-soft);
+  --accent-end: var(--color-sky);
+}
+
+.color-sky {
+  --accent: var(--color-sky);
+  --accent-soft: var(--color-sky-soft);
+  --accent-end: var(--color-mint);
+}
+
+.color-lavender {
+  --accent: var(--color-lavender);
+  --accent-soft: var(--color-lavender-soft);
+  --accent-end: var(--color-coral);
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

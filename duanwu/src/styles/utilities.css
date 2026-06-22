@@ -1,0 +1,82 @@
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--content-max);
+  margin-inline: auto;
+  padding-inline: var(--content-pad);
+}
+
+.stack > * + * {
+  margin-top: var(--stack-space, var(--space-5));
+}
+
+.center-text {
+  text-align: center;
+}
+
+.brush-font {
+  font-family: var(--font-brush);
+}
+
+.display-font {
+  font-family: var(--font-display);
+}
+
+.serif-font {
+  font-family: var(--font-serif);
+}
+
+.vertical-rl {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+.paper-noise {
+  background-image: var(--paper-noise);
+}
+
+.ink-text {
+  color: var(--color-ink);
+}
+
+.vermillion-text {
+  color: var(--color-vermillion);
+}
+
+.gold-text {
+  color: var(--color-gold);
+}
+
+.muted {
+  color: var(--text-muted);
+}
+
+.soft-divider {
+  border: 0;
+  border-top: 1px dashed var(--color-ink-faint);
+  margin-block: var(--space-6);
+}
+
+.no-scroll {
+  overflow: hidden;
+}
+
+.no-scroll-ios {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}

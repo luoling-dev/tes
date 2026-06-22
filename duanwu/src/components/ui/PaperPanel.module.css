@@ -1,0 +1,34 @@
+.panel {
+  position: relative;
+  background: rgba(253, 250, 240, 0.92);
+  border: 1px solid rgba(26, 26, 26, 0.08);
+  border-radius: var(--r-lg);
+  padding: var(--space-7) var(--space-6);
+  box-shadow: var(--shadow-paper);
+  background-image: var(--paper-noise);
+  background-size: 200px 200px;
+  background-repeat: repeat;
+  background-blend-mode: multiply;
+  transition: box-shadow var(--d-med) var(--ease-brush);
+}
+
+.panel:hover {
+  box-shadow: var(--shadow-paper-strong);
+}
+
+.panel::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(26, 26, 26, 0.06);
+  border-radius: calc(var(--r-lg) - 4px);
+  pointer-events: none;
+}
+
+.seal {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  transform: rotate(8deg);
+  filter: drop-shadow(0 4px 10px rgba(200, 16, 46, 0.3));
+}

@@ -1,0 +1,175 @@
+{
+  "page": {
+    "title": "Mini Games",
+    "subtitle": "Three ways to celebrate Duanwu."
+  },
+  "hub": {
+    "intro": "Three festival games — find a little joy in tradition.",
+    "tabs": {
+      "quiz": "Trivia",
+      "race": "Dragon Boat",
+      "sachet": "Sachet DIY"
+    }
+  },
+  "quiz": {
+    "title": "Duanwu Trivia",
+    "subtitle": "Ten questions · how much do you know about Duanwu?",
+    "start": "Start",
+    "next": "Next",
+    "submit": "Submit",
+    "score": "Score",
+    "correct": "Correct!",
+    "wrong": "Not quite",
+    "progress": "Question {{current}} / {{total}}",
+    "result": {
+      "title": "Quiz complete",
+      "perfect": "🌟 Perfect! You truly know Duanwu.",
+      "great": "👏 Excellent — tradition lives in you.",
+      "good": "🙂 Well done — keep at it.",
+      "soso": "💡 Read a little more — and come back.",
+      "scoreLine": "You got {{correct}} / {{total}} right",
+      "newBest": "New best!",
+      "again": "Play again"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Duanwu falls on which day of the lunar calendar?",
+        "options": ["1st day of the 1st month", "3rd day of the 3rd month", "5th day of the 5th month", "7th day of the 7th month"],
+        "answer": 2,
+        "explain": "Duanwu is the 5th day of the 5th lunar month. 'Duan' means beginning, and 'wu' (午) sounds like 'wu' (五, five)."
+      },
+      {
+        "id": "q2",
+        "prompt": "Whose story is most widely associated with Duanwu?",
+        "options": ["Li Bai", "Qu Yuan", "Su Shi", "Zhuge Liang"],
+        "answer": 1,
+        "explain": "Qu Yuan drowned in the Miluo River; the people of Chu mourned him — and the festival's customs were born."
+      },
+      {
+        "id": "q3",
+        "prompt": "Which leaf is most commonly used to wrap zongzi?",
+        "options": ["Lotus leaf", "Bamboo blade", "Indocalamus (or reed) leaf", "Bay leaf"],
+        "answer": 2,
+        "explain": "Indocalamus leaves are the most common; Jiangnan often uses reed; Guangdong and Hainan use zhong leaves."
+      },
+      {
+        "id": "q4",
+        "prompt": "Which colors make up the 'five-color threads'?",
+        "options": [
+          "Red, orange, yellow, green, blue",
+          "Cyan, red, yellow, white, black",
+          "Gold, silver, copper, iron, tin",
+          "Pink, purple, blue, green, white"
+        ],
+        "answer": 1,
+        "explain": "Cyan (wood), red (fire), yellow (earth), white (metal), black (water) — the five colors of the Five Phases."
+      },
+      {
+        "id": "q5",
+        "prompt": "Which two plants are hung at the door for Duanwu?",
+        "options": ["Mugwort and calamus", "Peach and willow", "Orchid and chrysanthemum", "Jasmine and plum"],
+        "answer": 0,
+        "explain": "Mugwort figures and calamus 'swords' are hung at the door — fragrant medicinals against pestilence."
+      },
+      {
+        "id": "q6",
+        "prompt": "Which of the following is NOT a Duanwu custom?",
+        "options": ["Dragon-boat racing", "Wearing sachets", "Realgar wine", "Climbing heights to enjoy chrysanthemums"],
+        "answer": 3,
+        "explain": "Climbing and chrysanthemum-viewing belong to the Double-Ninth festival."
+      },
+      {
+        "id": "q7",
+        "prompt": "What does the drummer mainly do on a dragon boat?",
+        "options": [
+          "Scare off water demons with sound",
+          "Set a unified rhythm for the paddlers",
+          "Salute the judges on behalf of the crew",
+          "Signal the steerer to turn"
+        ],
+        "answer": 1,
+        "explain": "The drummer keeps the beat — paddlers stroke in unison. The drummer is the boat's heartbeat."
+      },
+      {
+        "id": "q8",
+        "prompt": "What flavor of zongzi is Jiaxing most famous for?",
+        "options": ["Sweet red-bean", "Sweet jujube", "Savory pork", "Sweet egg-yolk"],
+        "answer": 2,
+        "explain": "Jiaxing pork zongzi is the king of Jiangnan — soy-soaked rice, marinated pork belly, slow-boiled."
+      },
+      {
+        "id": "q9",
+        "prompt": "In what year was Duanwu inscribed on UNESCO's Intangible Heritage list?",
+        "options": ["2001", "2006", "2009", "2012"],
+        "answer": 2,
+        "explain": "In 2009, UNESCO inscribed the Dragon Boat Festival on the Representative List of the Intangible Cultural Heritage of Humanity."
+      },
+      {
+        "id": "q10",
+        "prompt": "What is the traditional Duanwu greeting?",
+        "options": ["Duanwu kuaile (Happy Duanwu)", "Duanwu ankang (Peace & well-being)", "Duanwu facai (Prosper)", "Duanwu fengshou (Bountiful)"],
+        "answer": 1,
+        "explain": "Because Duanwu commemorates a tragic loyal soul and wards off illness, the proper greeting is 'Duanwu ankang' — peace & well-being."
+      }
+    ]
+  },
+  "race": {
+    "title": "Dragon Boat Race",
+    "subtitle": "Rhythm tap · 60-meter course",
+    "intro": "Press Space or tap 'Paddle!' — each tap is one stroke. Steady rhythm wins. Spamming burns your stamina; when it hits zero, you'll slow down.",
+    "controls": {
+      "paddle": "Paddle!",
+      "paddleHint": "(Space / Tap)",
+      "start": "Start race",
+      "restart": "Race again"
+    },
+    "hud": {
+      "distance": "Distance",
+      "stamina": "Stamina",
+      "rank": "Rank",
+      "time": "Time",
+      "place1": "1st",
+      "place2": "2nd",
+      "place3": "3rd",
+      "place4": "4th"
+    },
+    "result": {
+      "title": "Race finished",
+      "win": "🏆 First place!",
+      "second": "🥈 So close",
+      "third": "🥉 Hard fought",
+      "last": "🎌 Glory of the river",
+      "yourTime": "Your time: {{time}}s",
+      "yourPlace": "Place: {{place}}",
+      "best": "Local best: {{time}}s",
+      "newBest": "New record!"
+    },
+    "reducedMotion": {
+      "label": "Reduced-motion mode: boats shown as moving dots."
+    }
+  },
+  "sachet": {
+    "title": "Sachet DIY",
+    "subtitle": "Mix five colors · pick a pattern",
+    "intro": "Choose from five traditional colors and four classical patterns to craft your own sachet.",
+    "labels": {
+      "body": "Body",
+      "tassel": "Tassel",
+      "cord": "Cord",
+      "pattern": "Pattern",
+      "preview": "Preview"
+    },
+    "patterns": {
+      "plain": "Plain",
+      "cloud": "Cloud",
+      "phoenix": "Phoenix",
+      "lotus": "Lotus"
+    },
+    "actions": {
+      "randomize": "Randomize",
+      "savePng": "Save image",
+      "savedHint": "Saved"
+    }
+  }
+}

@@ -1,0 +1,129 @@
+:root {
+  /* === Colors -- light theme === */
+  --color-coral: #ff6b6b;
+  --color-coral-soft: #ffe5e5;
+  --color-coral-deep: #e94545;
+  --color-gold: #ffd166;
+  --color-gold-soft: #fff3d0;
+  --color-mint: #06d6a0;
+  --color-mint-soft: #d4f5e9;
+  --color-sky: #80c7ff;
+  --color-sky-soft: #dceeff;
+  --color-lavender: #c4b5fd;
+  --color-lavender-soft: #ede9fe;
+
+  --color-ink: #2d3748;
+  --color-ink-soft: #4a5568;
+  --color-ink-faint: rgba(45, 55, 72, 0.12);
+
+  --bg-page: #fef8f0;
+  --bg-page-deep: #fbf0e0;
+  --bg-card: #ffffff;
+  --bg-card-soft: rgba(255, 255, 255, 0.7);
+
+  --text: #2d3748;
+  --text-muted: #4a5568;
+  --text-soft: #718096;
+  --text-on-coral: #ffffff;
+
+  /* === Shadows === */
+  --shadow-sm: 0 2px 8px rgba(45, 55, 72, 0.06);
+  --shadow-md: 0 8px 24px rgba(45, 55, 72, 0.08);
+  --shadow-lg: 0 20px 50px rgba(45, 55, 72, 0.12);
+  --shadow-coral: 0 12px 30px rgba(255, 107, 107, 0.25);
+  --shadow-mint: 0 12px 30px rgba(6, 214, 160, 0.2);
+
+  /* === Spacing === */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+
+  /* === Radius === */
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --r-xl: 32px;
+  --r-pill: 999px;
+
+  /* === Typography === */
+  --font-display: 'Inter', 'Noto Sans SC', 'PingFang SC', system-ui, sans-serif;
+  --font-sans: 'Inter', 'Noto Sans SC', 'PingFang SC', system-ui, sans-serif;
+  --font-serif: 'Noto Serif SC', 'Songti SC', 'STSong', serif;
+  --font-brush: 'Caveat', 'ZCOOL XiaoWei', 'Long Cang', cursive;
+  --font-mono: ui-monospace, 'SF Mono', Consolas, monospace;
+
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.9375rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.375rem;
+  --fs-xl: 1.875rem;
+  --fs-2xl: 2.5rem;
+  --fs-3xl: clamp(2.5rem, 6vw, 4rem);
+  --fs-display: clamp(3rem, 9vw, 5.5rem);
+
+  --lh-tight: 1.2;
+  --lh-snug: 1.4;
+  --lh-base: 1.6;
+  --lh-loose: 1.85;
+
+  /* === Layout === */
+  --content-max: 1100px;
+  --content-pad: clamp(1rem, 3vw, 2rem);
+
+  /* === Motion === */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-soft: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --d-fast: 200ms;
+  --d-med: 400ms;
+  --d-slow: 700ms;
+
+  /* === Z-index === */
+  --z-bg: 0;
+  --z-content: 10;
+  --z-header: 50;
+  --z-modal: 100;
+}
+
+/* === Dark theme override === */
+:root[data-theme='dark'] {
+  --bg-page: #1a1f2e;
+  --bg-page-deep: #14182a;
+  --bg-card: #242b3d;
+  --bg-card-soft: rgba(36, 43, 61, 0.7);
+
+  --text: #f7fafc;
+  --text-muted: #cbd5e0;
+  --text-soft: #a0aec0;
+
+  --color-ink: #f7fafc;
+  --color-ink-soft: #e2e8f0;
+  --color-ink-faint: rgba(247, 250, 252, 0.12);
+
+  --color-coral-soft: rgba(255, 107, 107, 0.18);
+  --color-gold-soft: rgba(255, 209, 102, 0.15);
+  --color-mint-soft: rgba(6, 214, 160, 0.15);
+  --color-sky-soft: rgba(128, 199, 255, 0.15);
+  --color-lavender-soft: rgba(196, 181, 253, 0.15);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --d-fast: 0ms;
+    --d-med: 0ms;
+    --d-slow: 0ms;
+  }
+}

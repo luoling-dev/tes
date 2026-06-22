@@ -1,0 +1,39 @@
+.footer {
+  margin-top: var(--space-9);
+  padding: var(--space-7) 0 var(--space-6);
+  border-top: 1px dashed var(--color-ink-faint);
+}
+
+.inner {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--content-pad);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+  font-family: var(--font-sans);
+}
+
+.line {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+}
+
+.heart {
+  display: inline-flex;
+  color: var(--color-coral);
+  margin: 0 0.1rem;
+}
+
+.tag {
+  font-family: var(--font-brush);
+  font-size: var(--fs-lg);
+  color: var(--color-coral);
+  margin: 0;
+}

@@ -1,0 +1,117 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-5);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: var(--space-5);
+  border-radius: var(--r-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--color-ink-faint);
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--d-fast) var(--ease-out),
+    box-shadow var(--d-fast) var(--ease-out);
+  text-decoration: none;
+  color: var(--text);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-end, var(--accent)));
+  opacity: 0;
+  transition: opacity var(--d-fast) var(--ease-out);
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.card:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cardEmoji {
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.cardArrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  transition: transform var(--d-fast) var(--ease-out),
+    background var(--d-fast) var(--ease-out);
+}
+
+.card:hover .cardArrow {
+  transform: rotate(-30deg) scale(1.1);
+  background: var(--accent);
+  color: #fff;
+}
+
+.cardName {
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  color: var(--text);
+  margin: 0;
+  font-weight: 600;
+}
+
+.cardDesc {
+  font-family: var(--font-serif);
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  line-height: var(--lh-loose);
+  margin: 0;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--r-pill);
+  background: var(--accent-soft);
+  color: var(--accent);
+  letter-spacing: 0.05em;
+}
+
+/* Color variants */
+.color-coral { --accent: var(--color-coral); --accent-soft: var(--color-coral-soft); --accent-end: var(--color-gold); }
+.color-mint { --accent: var(--color-mint); --accent-soft: var(--color-mint-soft); --accent-end: var(--color-sky); }
+.color-gold { --accent: var(--color-gold); --accent-soft: var(--color-gold-soft); --accent-end: var(--color-coral); }
+.color-lavender { --accent: var(--color-lavender); --accent-soft: var(--color-lavender-soft); --accent-end: var(--color-sky); }
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

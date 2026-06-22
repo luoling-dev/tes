@@ -1,0 +1,21 @@
+.skip {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 1000;
+  padding: 0.5rem 1rem;
+  background: var(--color-vermillion);
+  color: var(--text-on-red);
+  border-radius: var(--r-md);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  text-decoration: none;
+  transform: translateY(-200%);
+  transition: transform var(--d-fast) var(--ease-brush);
+}
+
+.skip:focus-visible {
+  transform: translateY(0);
+  outline: 2px solid var(--color-gold-bright);
+  outline-offset: 2px;
+}

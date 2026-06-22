@@ -1,0 +1,61 @@
+{
+  "page": {
+    "title": "Customs",
+    "subtitle": "Six rites of the fifth month."
+  },
+  "intro": "Customs vary across the regions of China — yet all carry the same wish for peace and well-being. From the table to the body, every custom is an ancestral dialogue with the season, the river, and the unseen. Click any tile to read more.",
+  "items": [
+    {
+      "key": "zongzi",
+      "name": "Wrapping Zongzi",
+      "tag": "Taste of memory",
+      "blurb": "Glutinous rice, fragrant leaves, fifth-month perfume.",
+      "detail": "Zongzi — anciently called 'jiaoshu' — are glutinous-rice parcels wrapped in bamboo, reed, or lotus leaves and steamed. Tradition holds that villagers cast rice into the river to feed fish away from Qu Yuan's body. Northern styles tend to sweet (jujube, red bean, candied fruit); southern styles favor savory (pork, salted yolk, ham). Shapes range from triangles to four-corners, long cylinders, and pagodas.",
+      "tip": "Tie with five-color thread before steaming — secure and seasonal."
+    },
+    {
+      "key": "boat",
+      "name": "Dragon Boat Racing",
+      "tag": "Hundred boats on the river",
+      "blurb": "Drums thunder, oars flash, boats surge ahead.",
+      "detail": "Dragon-boat racing began with the people of Chu rowing out to save Qu Yuan. The long boats are carved with dragon heads and tails. A drummer sets the rhythm, paddlers strike as one, a steerer holds the course. Miluo (Hunan), Shunde (Guangdong), Minnan (Fujian), Tai O (Hong Kong) — every region has its own variations. Today it is an international sport, included in the 2010 Guangzhou Asian Games.",
+      "tip": "The drummer's beat is the boat's heartbeat."
+    },
+    {
+      "key": "mugwort",
+      "name": "Hanging Mugwort & Calamus",
+      "tag": "Warding off pestilence",
+      "blurb": "Calamus as sword, mugwort as banner.",
+      "detail": "The fifth month is the height of the plum rains in southern China — mosquitoes thrive, damp seeps in. Mugwort (folded into 'mugwort figures') is hung at the door; calamus leaves, shaped like swords, are placed above the lintel. Their aromatics and medicinal properties were said to repel insects and disease. Today, a bundle of both, tied with red string, hangs inverted at the door.",
+      "tip": "When dried, mugwort can be burned to fumigate rooms."
+    },
+    {
+      "key": "sachet",
+      "name": "Wearing Sachets",
+      "tag": "A child's delight",
+      "blurb": "Brocade pouches, packed with fragrance.",
+      "detail": "Sachets are filled with atractylodes, angelica, calamus, mugwort, realgar and other aromatic herbs, sewn in colored silk and finished with tassels. Worn at the waist or hung from carriages, they bring both fragrance and warding power. Children wear them especially; today they come in zodiac, lotus, and gourd shapes.",
+      "tip": "Traditionally five herbs — together called the 'five fragrances'."
+    },
+    {
+      "key": "threads",
+      "name": "Five-Color Threads",
+      "tag": "The Five Phases",
+      "blurb": "Cyan, red, yellow, white, black — the Five Elements woven into thread.",
+      "detail": "Threads of cyan, red, yellow, white, and black — corresponding to metal, wood, water, fire, and earth — were tied around wrists, ankles, or necks at dawn on Duanwu. After the seventh-eve festival they were cast into water or tucked into a wall corner, a rite called 'extending-life threads'.",
+      "tip": "Untying the thread before its time was said to break its protection."
+    },
+    {
+      "key": "wine",
+      "name": "Realgar Wine",
+      "tag": "Against the hundred venoms",
+      "blurb": "One cup of realgar — and the demons recede.",
+      "detail": "Realgar wine — yellow wine or rice wine mixed with powdered realgar — is bright red and pungent. Drunk at noon on Duanwu, it was believed to neutralize the 'five venoms' (snake, scorpion, centipede, gecko, spider). Brush-dipped, it was used to inscribe the character 王 (king) on children's foreheads. Since realgar contains arsenic, today it is largely replaced by calamus or mugwort wine.",
+      "tip": "Modern medicine advises against drinking — keep it cultural."
+    }
+  ],
+  "modal": {
+    "originLabel": "Origin",
+    "tipLabel": "A folk note"
+  }
+}

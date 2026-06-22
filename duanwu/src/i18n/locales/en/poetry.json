@@ -1,0 +1,151 @@
+{
+  "page": {
+    "title": "Poetry",
+    "subtitle": "A thousand years of ink — still flowing."
+  },
+  "intro": "Qu Yuan's Songs of Chu founded the sao-style verse. Tang and Song poets returned to Duanwu time and again. Nine poems, chosen as a small gathering.",
+  "tabs": { "all": "All", "qu": "Qu Yuan", "tang": "Tang", "song": "Song" },
+  "poems": [
+    {
+      "id": "lisao",
+      "title": "Lisao (excerpt)",
+      "author": "Qu Yuan",
+      "dynasty": "Warring States",
+      "lines": [
+        "The road ahead is long and winding,",
+        "Yet I shall search high and low.",
+        "What my heart cherishes,",
+        "Not nine deaths could shake."
+      ],
+      "translation": "The road before me stretches far. I will search every height and depth for the truth. What my heart loves I shall hold to, even unto nine deaths.",
+      "note": "Lisao is Qu Yuan's manifesto. The Dragon Boat Festival sprang from his death — fitting that it opens here."
+    },
+    {
+      "id": "guoshang",
+      "title": "Nine Songs · Hymn to the Fallen (excerpt)",
+      "author": "Qu Yuan",
+      "dynasty": "Warring States",
+      "lines": [
+        "Wielding the Wu halberd, in rhinoceros mail,",
+        "Chariots wheel-to-wheel, blades meet blades.",
+        "Brave they were, mighty they were,",
+        "Steadfast — none could subdue."
+      ],
+      "translation": "Holding the Wu spear, clad in rhinoceros armor; chariots clash, short blades meet. Both brave and martial, steadfast and unbreakable.",
+      "note": "An elegy for the fallen of Chu. Qu Yuan's loyalty echoes through Duanwu."
+    },
+    {
+      "id": "wenxiu",
+      "title": "Duanwu",
+      "author": "Wen Xiu",
+      "dynasty": "Tang",
+      "lines": [
+        "Who first marked Duanwu as a day?",
+        "Through ages, the answer is Qu Yuan.",
+        "Pity the great Chu river, ever vast,",
+        "Yet powerless to wash a loyal man's wrong."
+      ],
+      "translation": "Who established Duanwu? Through millennia, all say it was for Qu Yuan. The Chu river flows endlessly, yet cannot wash away the wrong done to that loyal minister.",
+      "note": "A short Tang poem by the monk Wen Xiu — now a classic of the festival."
+    },
+    {
+      "id": "yinyaofan",
+      "title": "Day of Duanwu",
+      "author": "Yin Yaofan",
+      "dynasty": "Tang",
+      "lines": [
+        "In youth the festival doubled my feeling;",
+        "Now in age, who knows what stirs within?",
+        "I no longer follow mugwort and talisman,",
+        "I only ask for calamus wine — and quiet years."
+      ],
+      "translation": "In youth Duanwu felt twice as full of feeling; now in age, who can read what rises inside? I no longer hang mugwort or paste talismans — I only wish for a cup of calamus wine, and a few words on peaceful days.",
+      "note": "A Tang piece that turns from holiday bustle to quiet reflection — its own kind of bearing."
+    },
+    {
+      "id": "zhangshuo",
+      "title": "Duanwu",
+      "author": "Zhang Yue",
+      "dynasty": "Tang",
+      "lines": [
+        "Duanwu nears the height of summer;",
+        "Clear weather, days grown long.",
+        "Salt and plum already season the tripod,",
+        "Yeast and grain pass the cup around."
+      ],
+      "translation": "Duanwu falls at midsummer — skies clear, days lengthen. Salt and plum flavor the bronze tripod; fermented grains brew wine for the cup.",
+      "note": "An official piece by the Tang prime-minister-poet Zhang Yue — gracious, ceremonial, opening from the season itself."
+    },
+    {
+      "id": "sushi",
+      "title": "Huan Xi Sha · Duanwu",
+      "author": "Su Shi",
+      "dynasty": "Song",
+      "lines": [
+        "A fine sweat threads the green silk gown.",
+        "Tomorrow, Duanwu — bathe in orchid water.",
+        "Fragrance and oil drift on the bright river.",
+        "Colored threads wound on jade-red arms,",
+        "Small talismans hung on green-cloud hair.",
+        "May this fair meeting last a thousand years."
+      ],
+      "translation": "A film of sweat shows through the green silk. Tomorrow is Duanwu — she bathes with orchid. River sparkles with perfume. Five-color threads on her red arm, a small charm in her dark hair. May this meeting last a thousand years.",
+      "note": "Su Shi's Duanwu — old customs and tender affection in one breath."
+    },
+    {
+      "id": "luyou",
+      "title": "Double-Fifth at Yi-Mao Year",
+      "author": "Lu You",
+      "dynasty": "Song",
+      "lines": [
+        "Double-Fifth is fine in the mountain village,",
+        "Pomegranate blossoms are suddenly thick.",
+        "Zongzi tied into two little knots,",
+        "Mugwort fixed atop the tall cap.",
+        "By old custom I store the herbs,",
+        "Even my thin body takes a touch of cinnabar.",
+        "Sun slants, all duties done —",
+        "A quiet smile to cup and dish."
+      ],
+      "translation": "Duanwu is fine in the mountain village; pomegranate has bloomed in a rush. Two zongzi tied like little buns; mugwort pinned in my high cap. By old custom I gather the medicinal herbs; even this thin body gets a dab of red. Sun goes down, the day's work done — I smile to my cup and my plate.",
+      "note": "Lu You's village Duanwu in his late years — plain, contented, the heart of the old poet at ease."
+    },
+    {
+      "id": "meiyaochen",
+      "title": "Fifth Day of the Fifth Month",
+      "author": "Mei Yaochen",
+      "dynasty": "Song",
+      "lines": [
+        "Qu Yuan has sunk and died;",
+        "The men of Chu cannot bear the grief.",
+        "What could withstand slander?",
+        "They could only drive away the dragons.",
+        "His living wrong went unredeemed,",
+        "His vanished trace still pursued.",
+        "Blue pools of Yuan and Xiang —",
+        "Surely they mirror a thousand peaks."
+      ],
+      "translation": "Qu Yuan has drowned; the people of Chu cannot contain their grief. What could stand against the slander? They could only drive off the river dragons. The wrong he bore in life remained; they still chased his vanished trace. The clear pools of Yuan and Xiang — surely they reflect a thousand mountain peaks.",
+      "note": "Mei Yaochen's mourning of Qu Yuan — somber, with a vast still horizon at the end."
+    },
+    {
+      "id": "zhanglei",
+      "title": "Echoing Duanwu",
+      "author": "Zhang Lei",
+      "dynasty": "Song",
+      "lines": [
+        "Boats race on, for sorrow a thousand years old,",
+        "The loyal soul, once gone, cannot return.",
+        "State fallen, body lost — what remains today?",
+        "Only Lisao endures in the world."
+      ],
+      "translation": "Even today, dragon boats race to mourn an old injustice. The loyal soul never came back. The state is gone, the body lost — only Lisao remains.",
+      "note": "Zhang Lei's spare, sorrowful response-poem."
+    }
+  ],
+  "labels": {
+    "showOriginal": "Original",
+    "showTranslation": "Translation",
+    "showNote": "Reading"
+  }
+}

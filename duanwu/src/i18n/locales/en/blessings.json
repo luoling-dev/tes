@@ -1,0 +1,47 @@
+{
+  "page": {
+    "title": "Blessing Cards",
+    "subtitle": "Hand-crafted · word and color."
+  },
+  "intro": "Pick a phrase, choose a color and a hand, and write your Duanwu wish. Download as image or copy the text — send it to someone you love.",
+  "editor": {
+    "title": "Edit your card",
+    "recipientLabel": "To",
+    "recipientPlaceholder": "Dear family",
+    "senderLabel": "From",
+    "senderPlaceholder": "Your name",
+    "messageLabel": "Message",
+    "templateLabel": "Template",
+    "colorLabel": "Color",
+    "fontLabel": "Font",
+    "previewLabel": "Preview",
+    "senderSep": "--"
+  },
+  "templates": [
+    { "id": "ankang", "name": "Duanwu Ankang", "message": "Fragrant zongzi, racing boats — wishing you peace and ease this Duanwu." },
+    { "id": "manchang", "name": "Fragrance fills the hall", "message": "A thousand fibers in one zongzi — may fortune linger, long and lasting." },
+    { "id": "longzhou", "name": "Dragon boat sets sail", "message": "Oars rise over the river, drums rouse the four directions — sail well, prosper all." },
+    { "id": "wuyue", "name": "Pomegranate in May", "message": "May the pomegranate of the fifth month flame bright — and your days be calm, year on year." },
+    { "id": "aiye", "name": "Mugwort Breeze", "message": "Mugwort's clear breath, calamus as sword — may your year be calm, your days untroubled." },
+    { "id": "xiangnang", "name": "Sachet by Wrist", "message": "Five-color threads, sachet at your wrist — may the wind be warm, the spring within." },
+    { "id": "jiangnan", "name": "Jiangnan Duanwu", "message": "Misty Jiangnan — a hat of rain, a length of river — may your heart be a lotus, untouched by dust." },
+    { "id": "tongfeng", "name": "One Wind, A Thousand Miles", "message": "One wind across a thousand miles, ten thousand homes at one feast — may every kindred soul share this fair day." }
+  ],
+  "colors": [
+    { "id": "vermillion", "name": "Vermillion" },
+    { "id": "gold", "name": "Gold" },
+    { "id": "jade", "name": "Jade" }
+  ],
+  "fonts": [
+    { "id": "display", "name": "Brush display" },
+    { "id": "serif", "name": "Song serif" },
+    { "id": "brush", "name": "Running cursive" }
+  ],
+  "actions": {
+    "download": "Download image",
+    "copyText": "Copy message",
+    "copied": "Copied to clipboard",
+    "randomize": "Randomize",
+    "reset": "Reset"
+  }
+}

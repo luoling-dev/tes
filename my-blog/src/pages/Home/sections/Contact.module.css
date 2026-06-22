@@ -1,0 +1,92 @@
+.intro {
+  text-align: center;
+  font-family: var(--font-serif);
+  font-size: var(--fs-md);
+  color: var(--text-muted);
+  margin: 0 auto var(--space-6);
+  max-width: 480px;
+  line-height: var(--lh-loose);
+}
+
+.links {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--space-3);
+  max-width: 720px;
+  margin: 0 auto;
+  list-style: none;
+  padding: 0;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.9rem 1.1rem;
+  border-radius: var(--r-md);
+  background: var(--bg-card);
+  border: 1px solid var(--color-ink-faint);
+  color: var(--text);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--d-fast) var(--ease-out),
+    box-shadow var(--d-fast) var(--ease-out),
+    border-color var(--d-fast) var(--ease-out),
+    background var(--d-fast) var(--ease-out);
+}
+
+.link:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-coral);
+  box-shadow: var(--shadow-coral);
+  background: var(--color-coral-soft);
+}
+
+.linkIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--r-pill);
+  background: var(--color-coral-soft);
+  color: var(--color-coral);
+  flex-shrink: 0;
+  transition: transform var(--d-fast) var(--ease-out);
+}
+
+.link:hover .linkIcon {
+  transform: rotate(-12deg) scale(1.1);
+}
+
+.linkBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-width: 0;
+}
+
+.linkLabel {
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-soft);
+}
+
+.linkValue {
+  font-family: var(--font-display);
+  font-size: var(--fs-sm);
+  color: var(--text);
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.closing {
+  text-align: center;
+  font-family: var(--font-brush);
+  font-size: var(--fs-2xl);
+  color: var(--color-coral);
+  margin: var(--space-7) 0 0;
+}

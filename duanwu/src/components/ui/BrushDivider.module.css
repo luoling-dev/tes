@@ -1,0 +1,10 @@
+.wrap {
+  display: inline-block;
+  line-height: 0;
+  opacity: 0.7;
+  transition: opacity var(--d-fast) var(--ease-brush);
+}
+
+.wrap:hover {
+  opacity: 1;
+}

@@ -1,0 +1,32 @@
+.layer {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-bg);
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.shape {
+  position: absolute;
+  opacity: 0.35;
+  filter: blur(2px);
+  will-change: transform;
+}
+
+.circle {
+  border-radius: 50%;
+}
+
+.square {
+  border-radius: var(--r-md);
+}
+
+.coral { background: radial-gradient(circle, var(--color-coral) 0%, transparent 70%); }
+.gold { background: radial-gradient(circle, var(--color-gold) 0%, transparent 70%); }
+.mint { background: radial-gradient(circle, var(--color-mint) 0%, transparent 70%); }
+.sky { background: radial-gradient(circle, var(--color-sky) 0%, transparent 70%); }
+.lavender { background: radial-gradient(circle, var(--color-lavender) 0%, transparent 70%); }
+
+:root[data-theme='dark'] .shape {
+  opacity: 0.18;
+}

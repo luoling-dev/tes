@@ -1,0 +1,117 @@
+.section {
+  display: flex;
+  flex-direction: column;
+}
+
+.panel {
+  padding: var(--space-7);
+}
+
+.meta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: var(--space-5);
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+
+.cols {
+  display: grid;
+  grid-template-columns: minmax(180px, 240px) 1fr;
+  gap: var(--space-6);
+}
+
+.colHeading {
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  color: var(--text);
+  margin: 0 0 var(--space-3);
+  letter-spacing: 0.1em;
+  border-bottom: 1px dashed var(--color-ink-faint);
+  padding-bottom: 0.4rem;
+}
+
+.ingredients ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-family: var(--font-serif);
+  font-size: var(--fs-base);
+  color: var(--text);
+}
+
+.ingredients li {
+  position: relative;
+  padding-left: 1rem;
+}
+
+.ingredients li::before {
+  content: '·';
+  position: absolute;
+  left: 0;
+  color: var(--color-vermillion);
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  counter-reset: step;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  gap: 0.8rem;
+  align-items: flex-start;
+  padding: var(--space-3);
+  border-radius: var(--r-md);
+  background: rgba(212, 160, 23, 0.08);
+  transition: background var(--d-fast) var(--ease-brush),
+    transform var(--d-fast) var(--ease-brush);
+}
+
+.step:hover {
+  background: rgba(212, 160, 23, 0.15);
+  transform: translateX(3px);
+}
+
+.stepNum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background: var(--color-vermillion);
+  color: var(--text-on-red);
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+}
+
+.stepTitle {
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  color: var(--text);
+  margin: 0 0 0.2rem;
+  letter-spacing: 0.08em;
+}
+
+.stepBody {
+  font-family: var(--font-serif);
+  font-size: var(--fs-sm);
+  line-height: var(--lh-loose);
+  color: var(--text-muted);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .cols {
+    grid-template-columns: 1fr;
+  }
+}

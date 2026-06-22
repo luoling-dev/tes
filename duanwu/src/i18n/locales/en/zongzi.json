@@ -1,0 +1,142 @@
+{
+  "page": {
+    "title": "Zongzi Atlas",
+    "subtitle": "Sweet north, savory south — every region has its champion."
+  },
+  "intro": "A single bamboo leaf wraps the breadth of China. The north leans sweet — jujube, red bean. The south leans savory — pork, salted yolk. Click any marker on the map to taste a region.",
+  "map": {
+    "heading": "Zongzi across China",
+    "subheading": "Tap to taste",
+    "hint": "Hover or click a marker",
+    "axis": {
+      "sweet": "Sweet",
+      "savory": "Savory",
+      "sweetness": "Sweetness",
+      "savoriness": "Savoriness",
+      "richness": "Richness"
+    }
+  },
+  "regions": [
+    {
+      "key": "jiaxing",
+      "name": "Jiaxing Pork Zongzi",
+      "region": "Zhejiang · Jiaxing",
+      "side": "savory",
+      "icon": "🐖",
+      "desc": "King of Jiangnan zongzi. Glutinous rice soaked in soy sauce, fatty pork marinated and folded in bamboo leaves, slow-boiled until juices saturate every grain.",
+      "ingredients": ["Glutinous rice", "Pork belly", "Soy sauce", "Yellow wine", "Sugar"],
+      "taste": { "sweetness": 1, "savoriness": 5, "richness": 5 }
+    },
+    {
+      "key": "beijing",
+      "name": "Beijing Jujube Zongzi",
+      "region": "Beijing",
+      "side": "sweet",
+      "icon": "🌰",
+      "desc": "Triangular Beijing-style. Glutinous and yellow sticky rice studded with gold-thread jujubes or red bean paste, steamed and dipped in white sugar — simple, nostalgic.",
+      "ingredients": ["Glutinous rice", "Yellow sticky rice", "Gold-thread jujube", "Red bean paste"],
+      "taste": { "sweetness": 5, "savoriness": 0, "richness": 2 }
+    },
+    {
+      "key": "guangdong",
+      "name": "Cantonese Wrapped Zongzi",
+      "region": "Guangdong · Guangzhou",
+      "side": "savory",
+      "icon": "🥚",
+      "desc": "Generous and large — glutinous rice, mung bean, pork belly, salted egg yolk, chestnut, and dried shrimp all wrapped together. One zongzi makes a meal.",
+      "ingredients": ["Glutinous rice", "Mung bean", "Pork belly", "Salted egg yolk", "Chestnut", "Dried shrimp"],
+      "taste": { "sweetness": 1, "savoriness": 5, "richness": 5 }
+    },
+    {
+      "key": "minnan",
+      "name": "Minnan Braised Zongzi",
+      "region": "Fujian · Xiamen",
+      "side": "savory",
+      "icon": "🍤",
+      "desc": "Glutinous rice stir-fried until half cooked, then packed with braised meat, mushroom, chestnut, dried shrimp, and drizzled with peanut sauce and sweet chili after steaming.",
+      "ingredients": ["Glutinous rice", "Braised pork", "Mushroom", "Chestnut", "Dried shrimp", "Peanut sauce"],
+      "taste": { "sweetness": 2, "savoriness": 5, "richness": 5 }
+    },
+    {
+      "key": "yunnan",
+      "name": "Yunnan Ham Zongzi",
+      "region": "Yunnan · Xuanwei",
+      "side": "savory",
+      "icon": "🍖",
+      "desc": "Xuanwei ham zongzi — golden-red, salty and sweet. Glutinous rice with Xuanwei ham; the fat melts into the rice, leaving a deep umami afterglow.",
+      "ingredients": ["Glutinous rice", "Xuanwei ham", "Egg yolk"],
+      "taste": { "sweetness": 1, "savoriness": 5, "richness": 4 }
+    },
+    {
+      "key": "sichuan",
+      "name": "Sichuan Spicy Zongzi",
+      "region": "Sichuan",
+      "side": "savory",
+      "icon": "🌶️",
+      "desc": "Bashu spicy zongzi — glutinous rice mixed with Sichuan peppercorn, chili, and pork belly. Numbing-hot, savory, with a sweet-sour dip.",
+      "ingredients": ["Glutinous rice", "Pork belly", "Sichuan peppercorn", "Chili"],
+      "taste": { "sweetness": 1, "savoriness": 4, "richness": 4 }
+    },
+    {
+      "key": "hainan",
+      "name": "Hainan Ding'an Zongzi",
+      "region": "Hainan · Ding'an",
+      "side": "savory",
+      "icon": "🥥",
+      "desc": "Tropical character. Wrapped in zhong leaves (not bamboo). Filled with salted duck-egg yolk, pork belly, shrimp — easily half a pound each.",
+      "ingredients": ["Glutinous rice", "Salted duck-egg yolk", "Pork belly", "Shrimp"],
+      "taste": { "sweetness": 0, "savoriness": 5, "richness": 5 }
+    },
+    {
+      "key": "suzhou",
+      "name": "Suzhou Red-Bean Zongzi",
+      "region": "Jiangsu · Suzhou",
+      "side": "sweet",
+      "icon": "🟣",
+      "desc": "Silky red-bean paste, translucent glutinous rice, a piece of lard that melts in the mouth — sweet without being heavy.",
+      "ingredients": ["Glutinous rice", "Red bean paste", "Lard", "Sugar"],
+      "taste": { "sweetness": 5, "savoriness": 0, "richness": 4 }
+    }
+  ],
+  "unwrap": {
+    "heading": "Unwrap a Zongzi",
+    "subheading": "Tap the closed zongzi — see what's inside.",
+    "cta": "Unwrap",
+    "wrap": "Wrap again",
+    "fillingLabel": "Filling",
+    "fillings": {
+      "jujube": "Jujube",
+      "pork": "Pork belly",
+      "yolk": "Salted yolk",
+      "bean": "Red bean"
+    }
+  },
+  "recipe": {
+    "heading": "Make Zongzi at Home",
+    "subheading": "An easy household recipe",
+    "yield": "Makes ~12",
+    "time": "Soak 4 h · Boil 2 h",
+    "ingredients": {
+      "label": "Ingredients",
+      "items": [
+        "500 g round glutinous rice",
+        "30 dried bamboo leaves",
+        "250 g pork belly",
+        "3 tbsp soy sauce",
+        "1 tbsp yellow wine",
+        "1 tsp sugar",
+        "1 roll cotton twine"
+      ]
+    },
+    "steps": [
+      { "title": "Soak", "body": "Soak the rice in water for 4 hours; soften bamboo leaves in warm water and rinse." },
+      { "title": "Marinate", "body": "Cut pork belly into large cubes; marinate with soy sauce, wine, and sugar for 1 hour." },
+      { "title": "Mix the rice", "body": "Drain the rice and mix in the marinade — it turns golden." },
+      { "title": "Fold the leaves", "body": "Lay two leaves overlapping, fold into a cone." },
+      { "title": "Fill", "body": "A spoon of rice on the bottom, a cube of pork on top, more rice to fill." },
+      { "title": "Wrap", "body": "Fold the leaves over, shape into a triangle, tie with cotton twine." },
+      { "title": "Boil", "body": "Submerge fully in water. Bring to a boil, lower the heat, simmer for 2 hours." },
+      { "title": "Serve", "body": "Let cool slightly, cut the twine, peel the leaves — dip in sugar or eat plain." }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--content-max);
+  margin-inline: auto;
+  padding-inline: var(--content-pad);
+}
+
+.no-scroll {
+  overflow: hidden;
+}
+
+.brush-font {
+  font-family: var(--font-brush);
+}
+
+.text-coral {
+  color: var(--color-coral);
+}
+
+.text-mint {
+  color: var(--color-mint);
+}
+
+.text-gold {
+  color: var(--color-gold);
+}

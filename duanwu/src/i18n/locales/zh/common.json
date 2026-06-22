@@ -1,0 +1,64 @@
+{
+  "site": {
+    "brand": "端午",
+    "brandSub": "安康",
+    "title": "端午安康 · 端午节文化主题站",
+    "skipToContent": "跳到主要内容"
+  },
+  "nav": {
+    "home": "首页",
+    "origin": "由来",
+    "customs": "习俗",
+    "zongzi": "粽子",
+    "regions": "各地",
+    "poetry": "诗词",
+    "games": "游戏",
+    "blessings": "祝福",
+    "menu": "菜单",
+    "close": "关闭"
+  },
+  "lang": {
+    "label": "语言",
+    "zh": "中",
+    "en": "EN",
+    "switchTo": "切换到{{lang}}"
+  },
+  "music": {
+    "label": "背景音乐",
+    "on": "关闭背景音乐",
+    "off": "开启背景音乐",
+    "unavailable": "音频文件未就绪"
+  },
+  "actions": {
+    "next": "下一步",
+    "prev": "上一步",
+    "back": "返回",
+    "close": "关闭",
+    "restart": "重玩",
+    "start": "开始",
+    "save": "保存",
+    "download": "下载",
+    "copy": "复制",
+    "copied": "已复制",
+    "random": "随机",
+    "share": "分享",
+    "play": "开始游戏",
+    "tryAgain": "再来一次",
+    "knowMore": "了解更多",
+    "viewAll": "查看全部"
+  },
+  "footer": {
+    "credit": "为传承中华文化而作",
+    "year": "© {{year}} 端午安康",
+    "madeWith": "以传统国风设计 · 致敬千年文脉",
+    "linksTitle": "节日导览"
+  },
+  "errors": {
+    "notFoundTitle": "迷途",
+    "notFoundDesc": "你寻找的页面已随江水东流。",
+    "goHome": "回到首页"
+  },
+  "meta": {
+    "loading": "加载中…"
+  }
+}
